@@ -1,0 +1,3997 @@
+{
+  "gold_version": "1.0",
+  "case_count": 60,
+  "cases": [
+    {
+      "case_id": "GOLD-001",
+      "input": {
+        "request_id": "REQ-GOLD-0001",
+        "region_patient_ref": "RP-GOLD-0001",
+        "source_org": "示例县隗家镇卫生院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例乜医师",
+            "specialty": "心血管内科",
+            "title": "主任医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": "44-133",
+            "org": "示例县隗家镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0001",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "谷丙转氨酶",
+            "item_code": "LAB-ALT-01",
+            "value": "23",
+            "unit": "U/L",
+            "ref_range": "0-40",
+            "org": "示例县隗家镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0001",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "冠状动脉粥样硬化性心脏病",
+        "diagnosis_code": "I25.1",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [],
+      "expected_basis": [],
+      "expected_manual": [],
+      "is_negative": false,
+      "source": "脱敏替身 · 手写标注 · 类别=正样本（完整合格件）",
+      "note": "第 1 例正样本：五要素齐、三元组齐、诊断双填、准入三件套齐；decision=null（待决定，受理侧合法状态）"
+    },
+    {
+      "case_id": "GOLD-002",
+      "input": {
+        "request_id": "REQ-GOLD-0002",
+        "region_patient_ref": "RP-GOLD-0002",
+        "source_org": "示例街道社区卫生服务中心",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师丙",
+            "specialty": "呼吸内科",
+            "title": "主治医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": "44-133",
+            "org": "示例街道社区卫生服务中心",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0002",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "谷丙转氨酶",
+            "item_code": "LAB-ALT-01",
+            "value": "23",
+            "unit": "U/L",
+            "ref_range": "0-40",
+            "org": "示例街道社区卫生服务中心",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0002",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "2型糖尿病",
+        "diagnosis_code": "E11.9",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [],
+      "expected_basis": [],
+      "expected_manual": [],
+      "is_negative": false,
+      "source": "脱敏替身 · 手写标注 · 类别=正样本（完整合格件）",
+      "note": "第 2 例正样本：五要素齐、三元组齐、诊断双填、准入三件套齐；decision=null（待决定，受理侧合法状态）"
+    },
+    {
+      "case_id": "GOLD-003",
+      "input": {
+        "request_id": "REQ-GOLD-0003",
+        "region_patient_ref": "RP-GOLD-0003",
+        "source_org": "示例县第二人民医院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师丁",
+            "specialty": "内分泌科",
+            "title": "副主任医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": null,
+            "org": "示例县第二人民医院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0003",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "谷丙转氨酶",
+            "item_code": "LAB-ALT-01",
+            "value": "23",
+            "unit": "U/L",
+            "ref_range": "0-40",
+            "org": "示例县第二人民医院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0003",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "高血压心脏病",
+        "diagnosis_code": "I11.0",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [],
+      "expected_basis": [],
+      "expected_manual": [],
+      "is_negative": false,
+      "source": "脱敏替身 · 手写标注 · 类别=正样本（完整合格件）",
+      "note": "第 3 例正样本：五要素齐、三元组齐、诊断双填、准入三件套齐；decision=null（待决定，受理侧合法状态）"
+    },
+    {
+      "case_id": "GOLD-004",
+      "input": {
+        "request_id": "REQ-GOLD-0004",
+        "region_patient_ref": "RP-GOLD-0004",
+        "source_org": "示例镇卫生院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师甲",
+            "specialty": "肾内科",
+            "title": "副主任医师"
+          }
+        },
+        "decision": "accept",
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": "44-133",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0004",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "谷丙转氨酶",
+            "item_code": "LAB-ALT-01",
+            "value": "23",
+            "unit": "U/L",
+            "ref_range": "0-40",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0004",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "慢性肾脏病",
+        "diagnosis_code": "N18.9",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [],
+      "expected_basis": [],
+      "expected_manual": [],
+      "is_negative": false,
+      "source": "脱敏替身 · 手写标注 · 类别=正样本（完整合格件）",
+      "note": "第 4 例正样本：五要素齐、三元组齐、诊断双填、准入三件套齐；decision=accept"
+    },
+    {
+      "case_id": "GOLD-005",
+      "input": {
+        "request_id": "REQ-GOLD-0005",
+        "region_patient_ref": "RP-GOLD-0005",
+        "source_org": "示例县隗家镇卫生院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例乜医师",
+            "specialty": "心血管内科",
+            "title": "主任医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": "44-133",
+            "org": "示例县隗家镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0005",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "谷丙转氨酶",
+            "item_code": "LAB-ALT-01",
+            "value": "23",
+            "unit": "U/L",
+            "ref_range": "0-40",
+            "org": "示例县隗家镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0005",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "肌酸激酶",
+            "item_code": "LAB-CK-01",
+            "value": "186",
+            "unit": "U/L",
+            "ref_range": "0-200",
+            "org": "示例县隗家镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0005",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "冠状动脉粥样硬化性心脏病",
+        "diagnosis_code": "I25.1",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [],
+      "expected_basis": [],
+      "expected_manual": [],
+      "is_negative": false,
+      "source": "脱敏替身 · 手写标注 · 类别=正样本（完整合格件）",
+      "note": "第 5 例正样本：五要素齐、三元组齐、诊断双填、准入三件套齐；decision=null（待决定，受理侧合法状态）"
+    },
+    {
+      "case_id": "GOLD-006",
+      "input": {
+        "request_id": "REQ-GOLD-0006",
+        "region_patient_ref": "RP-GOLD-0006",
+        "source_org": "示例街道社区卫生服务中心",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师丙",
+            "specialty": "呼吸内科",
+            "title": "主治医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": null,
+            "org": "示例街道社区卫生服务中心",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0006",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "谷丙转氨酶",
+            "item_code": "LAB-ALT-01",
+            "value": "23",
+            "unit": "U/L",
+            "ref_range": "0-40",
+            "org": "示例街道社区卫生服务中心",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0006",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "2型糖尿病",
+        "diagnosis_code": "E11.9",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [],
+      "expected_basis": [],
+      "expected_manual": [],
+      "is_negative": false,
+      "source": "脱敏替身 · 手写标注 · 类别=正样本（完整合格件）",
+      "note": "第 6 例正样本：五要素齐、三元组齐、诊断双填、准入三件套齐；decision=null（待决定，受理侧合法状态）"
+    },
+    {
+      "case_id": "GOLD-007",
+      "input": {
+        "request_id": "REQ-GOLD-0007",
+        "region_patient_ref": "RP-GOLD-0007",
+        "source_org": "示例县第二人民医院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师丁",
+            "specialty": "内分泌科",
+            "title": "副主任医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": "44-133",
+            "org": "示例县第二人民医院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0007",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "谷丙转氨酶",
+            "item_code": "LAB-ALT-01",
+            "value": "23",
+            "unit": "U/L",
+            "ref_range": "0-40",
+            "org": "示例县第二人民医院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0007",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "高血压心脏病",
+        "diagnosis_code": "I11.0",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [],
+      "expected_basis": [],
+      "expected_manual": [],
+      "is_negative": false,
+      "source": "脱敏替身 · 手写标注 · 类别=正样本（完整合格件）",
+      "note": "第 7 例正样本：五要素齐、三元组齐、诊断双填、准入三件套齐；decision=null（待决定，受理侧合法状态）"
+    },
+    {
+      "case_id": "GOLD-008",
+      "input": {
+        "request_id": "REQ-GOLD-0008",
+        "region_patient_ref": "RP-GOLD-0008",
+        "source_org": "示例镇卫生院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师甲",
+            "specialty": "肾内科",
+            "title": "副主任医师"
+          }
+        },
+        "decision": "accept",
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": "44-133",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0008",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "谷丙转氨酶",
+            "item_code": "LAB-ALT-01",
+            "value": "23",
+            "unit": "U/L",
+            "ref_range": "0-40",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0008",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "慢性肾脏病",
+        "diagnosis_code": "N18.9",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [],
+      "expected_basis": [],
+      "expected_manual": [],
+      "is_negative": false,
+      "source": "脱敏替身 · 手写标注 · 类别=正样本（完整合格件）",
+      "note": "第 8 例正样本：五要素齐、三元组齐、诊断双填、准入三件套齐；decision=accept"
+    },
+    {
+      "case_id": "GOLD-009",
+      "input": {
+        "request_id": "REQ-GOLD-0009",
+        "region_patient_ref": "RP-GOLD-0009",
+        "source_org": "示例县隗家镇卫生院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例乜医师",
+            "specialty": "心血管内科",
+            "title": "主任医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": null,
+            "org": "示例县隗家镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0009",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "谷丙转氨酶",
+            "item_code": "LAB-ALT-01",
+            "value": "23",
+            "unit": "U/L",
+            "ref_range": "0-40",
+            "org": "示例县隗家镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0009",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "冠状动脉粥样硬化性心脏病",
+        "diagnosis_code": "I25.1",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [],
+      "expected_basis": [],
+      "expected_manual": [],
+      "is_negative": false,
+      "source": "脱敏替身 · 手写标注 · 类别=正样本（完整合格件）",
+      "note": "第 9 例正样本：五要素齐、三元组齐、诊断双填、准入三件套齐；decision=null（待决定，受理侧合法状态）"
+    },
+    {
+      "case_id": "GOLD-010",
+      "input": {
+        "request_id": "REQ-GOLD-0010",
+        "region_patient_ref": "RP-GOLD-0010",
+        "source_org": "示例街道社区卫生服务中心",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师丙",
+            "specialty": "呼吸内科",
+            "title": "主治医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": "44-133",
+            "org": "示例街道社区卫生服务中心",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0010",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "谷丙转氨酶",
+            "item_code": "LAB-ALT-01",
+            "value": "23",
+            "unit": "U/L",
+            "ref_range": "0-40",
+            "org": "示例街道社区卫生服务中心",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0010",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "肌酸激酶",
+            "item_code": "LAB-CK-01",
+            "value": "186",
+            "unit": "U/L",
+            "ref_range": "0-200",
+            "org": "示例街道社区卫生服务中心",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0010",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "2型糖尿病",
+        "diagnosis_code": "E11.9",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [],
+      "expected_basis": [],
+      "expected_manual": [],
+      "is_negative": false,
+      "source": "脱敏替身 · 手写标注 · 类别=正样本（完整合格件）",
+      "note": "第 10 例正样本：五要素齐、三元组齐、诊断双填、准入三件套齐；decision=null（待决定，受理侧合法状态）"
+    },
+    {
+      "case_id": "GOLD-011",
+      "input": {
+        "request_id": "REQ-GOLD-0011",
+        "region_patient_ref": "RP-GOLD-0011",
+        "source_org": "示例县第二人民医院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师丁",
+            "specialty": "内分泌科",
+            "title": "副主任医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": "44-133",
+            "org": "示例县第二人民医院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0011",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "谷丙转氨酶",
+            "item_code": "LAB-ALT-01",
+            "value": "23",
+            "unit": "U/L",
+            "ref_range": "0-40",
+            "org": "示例县第二人民医院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0011",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "高血压心脏病",
+        "diagnosis_code": "I11.0",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [],
+      "expected_basis": [],
+      "expected_manual": [],
+      "is_negative": false,
+      "source": "脱敏替身 · 手写标注 · 类别=正样本（完整合格件）",
+      "note": "第 11 例正样本：五要素齐、三元组齐、诊断双填、准入三件套齐；decision=null（待决定，受理侧合法状态）"
+    },
+    {
+      "case_id": "GOLD-012",
+      "input": {
+        "request_id": "REQ-GOLD-0012",
+        "region_patient_ref": "RP-GOLD-0012",
+        "source_org": "示例镇卫生院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师甲",
+            "specialty": "肾内科",
+            "title": "副主任医师"
+          }
+        },
+        "decision": "accept",
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": null,
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0012",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "谷丙转氨酶",
+            "item_code": "LAB-ALT-01",
+            "value": "23",
+            "unit": "U/L",
+            "ref_range": "0-40",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0012",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "慢性肾脏病",
+        "diagnosis_code": "N18.9",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [],
+      "expected_basis": [],
+      "expected_manual": [],
+      "is_negative": false,
+      "source": "脱敏替身 · 手写标注 · 类别=正样本（完整合格件）",
+      "note": "第 12 例正样本：五要素齐、三元组齐、诊断双填、准入三件套齐；decision=accept"
+    },
+    {
+      "case_id": "GOLD-013",
+      "input": {
+        "request_id": "REQ-GOLD-0013",
+        "region_patient_ref": "RP-GOLD-0013",
+        "source_org": "示例县隗家镇卫生院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例乜医师",
+            "specialty": "心血管内科",
+            "title": "主任医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": "44-133",
+            "org": "示例县隗家镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0013",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "谷丙转氨酶",
+            "item_code": "LAB-ALT-01",
+            "value": "23",
+            "unit": "U/L",
+            "ref_range": "0-40",
+            "org": "示例县隗家镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0013",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "冠状动脉粥样硬化性心脏病",
+        "diagnosis_code": "I25.1",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [],
+      "expected_basis": [],
+      "expected_manual": [],
+      "is_negative": false,
+      "source": "脱敏替身 · 手写标注 · 类别=正样本（完整合格件）",
+      "note": "第 13 例正样本：五要素齐、三元组齐、诊断双填、准入三件套齐；decision=null（待决定，受理侧合法状态）"
+    },
+    {
+      "case_id": "GOLD-014",
+      "input": {
+        "request_id": "REQ-GOLD-0014",
+        "region_patient_ref": "RP-GOLD-0014",
+        "source_org": "示例街道社区卫生服务中心",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师丙",
+            "specialty": "呼吸内科",
+            "title": "主治医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": "44-133",
+            "org": "示例街道社区卫生服务中心",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0014",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "谷丙转氨酶",
+            "item_code": "LAB-ALT-01",
+            "value": "23",
+            "unit": "U/L",
+            "ref_range": "0-40",
+            "org": "示例街道社区卫生服务中心",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0014",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "2型糖尿病",
+        "diagnosis_code": "E11.9",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [],
+      "expected_basis": [],
+      "expected_manual": [],
+      "is_negative": false,
+      "source": "脱敏替身 · 手写标注 · 类别=正样本（完整合格件）",
+      "note": "第 14 例正样本：五要素齐、三元组齐、诊断双填、准入三件套齐；decision=null（待决定，受理侧合法状态）"
+    },
+    {
+      "case_id": "GOLD-015",
+      "input": {
+        "request_id": "REQ-GOLD-0015",
+        "region_patient_ref": "RP-GOLD-0015",
+        "source_org": "示例县第二人民医院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师丁",
+            "specialty": "内分泌科",
+            "title": "副主任医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": null,
+            "org": "示例县第二人民医院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0015",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "谷丙转氨酶",
+            "item_code": "LAB-ALT-01",
+            "value": "23",
+            "unit": "U/L",
+            "ref_range": "0-40",
+            "org": "示例县第二人民医院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0015",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "肌酸激酶",
+            "item_code": "LAB-CK-01",
+            "value": "186",
+            "unit": "U/L",
+            "ref_range": "0-200",
+            "org": "示例县第二人民医院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0015",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "高血压心脏病",
+        "diagnosis_code": "I11.0",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [],
+      "expected_basis": [],
+      "expected_manual": [],
+      "is_negative": false,
+      "source": "脱敏替身 · 手写标注 · 类别=正样本（完整合格件）",
+      "note": "第 15 例正样本：五要素齐、三元组齐、诊断双填、准入三件套齐；decision=null（待决定，受理侧合法状态）"
+    },
+    {
+      "case_id": "GOLD-016",
+      "input": {
+        "request_id": "REQ-GOLD-0016",
+        "region_patient_ref": "RP-GOLD-0016",
+        "source_org": "示例镇卫生院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师甲",
+            "specialty": "肾内科",
+            "title": "副主任医师"
+          }
+        },
+        "decision": "accept",
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": "44-133",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0016",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "谷丙转氨酶",
+            "item_code": "LAB-ALT-01",
+            "value": "23",
+            "unit": "U/L",
+            "ref_range": "0-40",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0016",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "慢性肾脏病",
+        "diagnosis_code": "N18.9",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [],
+      "expected_basis": [],
+      "expected_manual": [],
+      "is_negative": false,
+      "source": "脱敏替身 · 手写标注 · 类别=正样本（完整合格件）",
+      "note": "第 16 例正样本：五要素齐、三元组齐、诊断双填、准入三件套齐；decision=accept"
+    },
+    {
+      "case_id": "GOLD-017",
+      "input": {
+        "request_id": "REQ-GOLD-0017",
+        "region_patient_ref": "RP-GOLD-0017",
+        "source_org": "示例县隗家镇卫生院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例乜医师",
+            "specialty": "心血管内科",
+            "title": "主任医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": "44-133",
+            "org": "示例县隗家镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0017",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "谷丙转氨酶",
+            "item_code": "LAB-ALT-01",
+            "value": "23",
+            "unit": "U/L",
+            "ref_range": "0-40",
+            "org": "示例县隗家镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0017",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "冠状动脉粥样硬化性心脏病",
+        "diagnosis_code": "I25.1",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [],
+      "expected_basis": [],
+      "expected_manual": [],
+      "is_negative": false,
+      "source": "脱敏替身 · 手写标注 · 类别=正样本（完整合格件）",
+      "note": "第 17 例正样本：五要素齐、三元组齐、诊断双填、准入三件套齐；decision=null（待决定，受理侧合法状态）"
+    },
+    {
+      "case_id": "GOLD-018",
+      "input": {
+        "request_id": "REQ-GOLD-0018",
+        "region_patient_ref": "RP-GOLD-0018",
+        "source_org": "示例街道社区卫生服务中心",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师丙",
+            "specialty": "呼吸内科",
+            "title": "主治医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": null,
+            "org": "示例街道社区卫生服务中心",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0018",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "谷丙转氨酶",
+            "item_code": "LAB-ALT-01",
+            "value": "23",
+            "unit": "U/L",
+            "ref_range": "0-40",
+            "org": "示例街道社区卫生服务中心",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0018",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "2型糖尿病",
+        "diagnosis_code": "E11.9",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [],
+      "expected_basis": [],
+      "expected_manual": [],
+      "is_negative": false,
+      "source": "脱敏替身 · 手写标注 · 类别=正样本（完整合格件）",
+      "note": "第 18 例正样本：五要素齐、三元组齐、诊断双填、准入三件套齐；decision=null（待决定，受理侧合法状态）"
+    },
+    {
+      "case_id": "GOLD-019",
+      "input": {
+        "request_id": "REQ-GOLD-0019",
+        "region_patient_ref": "RP-GOLD-0019",
+        "source_org": "示例县第二人民医院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师丁",
+            "specialty": "内分泌科",
+            "title": "副主任医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": "44-133",
+            "org": "示例县第二人民医院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0019",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "谷丙转氨酶",
+            "item_code": "LAB-ALT-01",
+            "value": "23",
+            "unit": "U/L",
+            "ref_range": "0-40",
+            "org": "示例县第二人民医院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0019",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "高血压心脏病",
+        "diagnosis_code": "I11.0",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [],
+      "expected_basis": [],
+      "expected_manual": [],
+      "is_negative": false,
+      "source": "脱敏替身 · 手写标注 · 类别=正样本（完整合格件）",
+      "note": "第 19 例正样本：五要素齐、三元组齐、诊断双填、准入三件套齐；decision=null（待决定，受理侧合法状态）"
+    },
+    {
+      "case_id": "GOLD-020",
+      "input": {
+        "request_id": "REQ-GOLD-0020",
+        "region_patient_ref": "RP-GOLD-0020",
+        "source_org": "示例镇卫生院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师甲",
+            "specialty": "肾内科",
+            "title": "副主任医师"
+          }
+        },
+        "decision": "accept",
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": "44-133",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0020",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "谷丙转氨酶",
+            "item_code": "LAB-ALT-01",
+            "value": "23",
+            "unit": "U/L",
+            "ref_range": "0-40",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0020",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "肌酸激酶",
+            "item_code": "LAB-CK-01",
+            "value": "186",
+            "unit": "U/L",
+            "ref_range": "0-200",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0020",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "慢性肾脏病",
+        "diagnosis_code": "N18.9",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [],
+      "expected_basis": [],
+      "expected_manual": [],
+      "is_negative": false,
+      "source": "脱敏替身 · 手写标注 · 类别=正样本（完整合格件）",
+      "note": "第 20 例正样本：五要素齐、三元组齐、诊断双填、准入三件套齐；decision=accept"
+    },
+    {
+      "case_id": "GOLD-021",
+      "input": {
+        "request_id": "REQ-GOLD-0021",
+        "region_patient_ref": "RP-GOLD-0021",
+        "source_org": "示例县隗家镇卫生院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例乜医师",
+            "specialty": "心血管内科",
+            "title": "主任医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": null,
+            "org": "示例县隗家镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0021",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "谷丙转氨酶",
+            "item_code": "LAB-ALT-01",
+            "value": "23",
+            "unit": "U/L",
+            "ref_range": "0-40",
+            "org": "示例县隗家镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0021",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "冠状动脉粥样硬化性心脏病",
+        "diagnosis_code": "I25.1",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [],
+      "expected_basis": [],
+      "expected_manual": [],
+      "is_negative": false,
+      "source": "脱敏替身 · 手写标注 · 类别=正样本（完整合格件）",
+      "note": "第 21 例正样本：五要素齐、三元组齐、诊断双填、准入三件套齐；decision=null（待决定，受理侧合法状态）"
+    },
+    {
+      "case_id": "GOLD-022",
+      "input": {
+        "request_id": "REQ-GOLD-0022",
+        "region_patient_ref": "RP-GOLD-0022",
+        "source_org": "示例街道社区卫生服务中心",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师丙",
+            "specialty": "呼吸内科",
+            "title": "主治医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": "44-133",
+            "org": "示例街道社区卫生服务中心",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0022",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "谷丙转氨酶",
+            "item_code": "LAB-ALT-01",
+            "value": "23",
+            "unit": "U/L",
+            "ref_range": "0-40",
+            "org": "示例街道社区卫生服务中心",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0022",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "2型糖尿病",
+        "diagnosis_code": "E11.9",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [],
+      "expected_basis": [],
+      "expected_manual": [],
+      "is_negative": false,
+      "source": "脱敏替身 · 手写标注 · 类别=正样本（完整合格件）",
+      "note": "第 22 例正样本：五要素齐、三元组齐、诊断双填、准入三件套齐；decision=null（待决定，受理侧合法状态）"
+    },
+    {
+      "case_id": "GOLD-023",
+      "input": {
+        "request_id": "REQ-GOLD-0023",
+        "region_patient_ref": "RP-GOLD-0023",
+        "source_org": "示例县第二人民医院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师丁",
+            "specialty": "内分泌科",
+            "title": "副主任医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": "44-133",
+            "org": "示例县第二人民医院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0023",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "谷丙转氨酶",
+            "item_code": "LAB-ALT-01",
+            "value": "23",
+            "unit": "U/L",
+            "ref_range": "0-40",
+            "org": "示例县第二人民医院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0023",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "高血压心脏病",
+        "diagnosis_code": "I11.0",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [],
+      "expected_basis": [],
+      "expected_manual": [],
+      "is_negative": false,
+      "source": "脱敏替身 · 手写标注 · 类别=正样本（完整合格件）",
+      "note": "第 23 例正样本：五要素齐、三元组齐、诊断双填、准入三件套齐；decision=null（待决定，受理侧合法状态）"
+    },
+    {
+      "case_id": "GOLD-024",
+      "input": {
+        "request_id": "REQ-GOLD-0024",
+        "region_patient_ref": "RP-GOLD-0024",
+        "source_org": "示例镇卫生院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师甲",
+            "specialty": "肾内科",
+            "title": "副主任医师"
+          }
+        },
+        "decision": "accept",
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": null,
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0024",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "谷丙转氨酶",
+            "item_code": "LAB-ALT-01",
+            "value": "23",
+            "unit": "U/L",
+            "ref_range": "0-40",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0024",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "慢性肾脏病",
+        "diagnosis_code": "N18.9",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [],
+      "expected_basis": [],
+      "expected_manual": [],
+      "is_negative": false,
+      "source": "脱敏替身 · 手写标注 · 类别=正样本（完整合格件）",
+      "note": "第 24 例正样本：五要素齐、三元组齐、诊断双填、准入三件套齐；decision=accept"
+    },
+    {
+      "case_id": "GOLD-025",
+      "input": {
+        "request_id": "REQ-GOLD-0025",
+        "region_patient_ref": "RP-GOLD-0025",
+        "source_org": "示例县隗家镇卫生院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例乜医师",
+            "specialty": "心血管内科",
+            "title": "主任医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": "44-133",
+            "org": "示例县隗家镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0025",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "谷丙转氨酶",
+            "item_code": "LAB-ALT-01",
+            "value": "23",
+            "unit": "U/L",
+            "ref_range": "0-40",
+            "org": "示例县隗家镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0025",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "肌酸激酶",
+            "item_code": "LAB-CK-01",
+            "value": "186",
+            "unit": "U/L",
+            "ref_range": "0-200",
+            "org": "示例县隗家镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0025",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "冠状动脉粥样硬化性心脏病",
+        "diagnosis_code": "I25.1",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [],
+      "expected_basis": [],
+      "expected_manual": [],
+      "is_negative": false,
+      "source": "脱敏替身 · 手写标注 · 类别=正样本（完整合格件）",
+      "note": "第 25 例正样本：五要素齐、三元组齐、诊断双填、准入三件套齐；decision=null（待决定，受理侧合法状态）"
+    },
+    {
+      "case_id": "GOLD-026",
+      "input": {
+        "request_id": "REQ-GOLD-0026",
+        "region_patient_ref": "RP-GOLD-0026",
+        "source_org": "示例街道社区卫生服务中心",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师丙",
+            "specialty": "呼吸内科",
+            "title": "主治医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": "44-133",
+            "org": "示例街道社区卫生服务中心",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0026",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "谷丙转氨酶",
+            "item_code": "LAB-ALT-01",
+            "value": "23",
+            "unit": "U/L",
+            "ref_range": "0-40",
+            "org": "示例街道社区卫生服务中心",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0026",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "2型糖尿病",
+        "diagnosis_code": "E11.9",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [],
+      "expected_basis": [],
+      "expected_manual": [],
+      "is_negative": false,
+      "source": "脱敏替身 · 手写标注 · 类别=正样本（完整合格件）",
+      "note": "第 26 例正样本：五要素齐、三元组齐、诊断双填、准入三件套齐；decision=null（待决定，受理侧合法状态）"
+    },
+    {
+      "case_id": "GOLD-027",
+      "input": {
+        "request_id": "REQ-GOLD-0027",
+        "region_patient_ref": "RP-GOLD-0027",
+        "source_org": "示例县第二人民医院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师丁",
+            "specialty": "内分泌科",
+            "title": "副主任医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": null,
+            "org": "示例县第二人民医院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0027",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "谷丙转氨酶",
+            "item_code": "LAB-ALT-01",
+            "value": "23",
+            "unit": "U/L",
+            "ref_range": "0-40",
+            "org": "示例县第二人民医院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0027",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "高血压心脏病",
+        "diagnosis_code": "I11.0",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [],
+      "expected_basis": [],
+      "expected_manual": [],
+      "is_negative": false,
+      "source": "脱敏替身 · 手写标注 · 类别=正样本（完整合格件）",
+      "note": "第 27 例正样本：五要素齐、三元组齐、诊断双填、准入三件套齐；decision=null（待决定，受理侧合法状态）"
+    },
+    {
+      "case_id": "GOLD-028",
+      "input": {
+        "request_id": "REQ-GOLD-0028",
+        "region_patient_ref": "RP-GOLD-0028",
+        "source_org": "示例镇卫生院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师甲",
+            "specialty": "肾内科",
+            "title": "副主任医师"
+          }
+        },
+        "decision": "accept",
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": "44-133",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0028",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "谷丙转氨酶",
+            "item_code": "LAB-ALT-01",
+            "value": "23",
+            "unit": "U/L",
+            "ref_range": "0-40",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0028",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "慢性肾脏病",
+        "diagnosis_code": "N18.9",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [],
+      "expected_basis": [],
+      "expected_manual": [],
+      "is_negative": false,
+      "source": "脱敏替身 · 手写标注 · 类别=正样本（完整合格件）",
+      "note": "第 28 例正样本：五要素齐、三元组齐、诊断双填、准入三件套齐；decision=accept"
+    },
+    {
+      "case_id": "GOLD-029",
+      "input": {
+        "request_id": "REQ-GOLD-0029",
+        "region_patient_ref": "RP-GOLD-0029",
+        "source_org": "示例镇卫生院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师甲",
+            "specialty": "肾内科",
+            "title": "副主任医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": "44-133",
+            "org": null,
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0029",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "慢性肾脏病",
+        "diagnosis_code": "N18.9",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [
+        {
+          "rule_id": "R4",
+          "field_path": "lab_items[0].org",
+          "basis_doc": "国卫医发〔2018〕25号《远程医疗服务管理规范（试行）》",
+          "basis_clause": "(三)(五) 资料采集（参照原卫生部《远程医疗管理规范（试行）》第十五至十八条）"
+        }
+      ],
+      "expected_basis": [
+        {
+          "rule_id": "R4",
+          "basis_doc": "国卫医发〔2018〕25号《远程医疗服务管理规范（试行）》",
+          "basis_clause": "(三)(五) 资料采集（参照原卫生部《远程医疗管理规范（试行）》第十五至十八条）"
+        }
+      ],
+      "expected_manual": [],
+      "is_negative": true,
+      "source": "脱敏替身 · 手写标注 · 类别=缺三元组",
+      "note": "检验项缺「提供机构」：缺哪项报哪项，不笼统写检验资料不全"
+    },
+    {
+      "case_id": "GOLD-030",
+      "input": {
+        "request_id": "REQ-GOLD-0030",
+        "region_patient_ref": "RP-GOLD-0030",
+        "source_org": "示例镇卫生院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师甲",
+            "specialty": "肾内科",
+            "title": "副主任医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "谷丙转氨酶",
+            "item_code": "LAB-ALT-01",
+            "value": "23",
+            "unit": "U/L",
+            "ref_range": "0-40",
+            "org": "示例镇卫生院",
+            "performed_at": null,
+            "report_no": "SAMPLE-RPT-0030",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "慢性肾脏病",
+        "diagnosis_code": "N18.9",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [
+        {
+          "rule_id": "R4",
+          "field_path": "lab_items[0].performed_at",
+          "basis_doc": "国卫医发〔2018〕25号《远程医疗服务管理规范（试行）》",
+          "basis_clause": "(三)(五) 资料采集（参照原卫生部《远程医疗管理规范（试行）》第十五至十八条）"
+        }
+      ],
+      "expected_basis": [
+        {
+          "rule_id": "R4",
+          "basis_doc": "国卫医发〔2018〕25号《远程医疗服务管理规范（试行）》",
+          "basis_clause": "(三)(五) 资料采集（参照原卫生部《远程医疗管理规范（试行）》第十五至十八条）"
+        }
+      ],
+      "expected_manual": [],
+      "is_negative": true,
+      "source": "脱敏替身 · 手写标注 · 类别=缺三元组",
+      "note": "检验项缺「检查检验时间」"
+    },
+    {
+      "case_id": "GOLD-031",
+      "input": {
+        "request_id": "REQ-GOLD-0031",
+        "region_patient_ref": "RP-GOLD-0031",
+        "source_org": "示例镇卫生院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师甲",
+            "specialty": "肾内科",
+            "title": "副主任医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": "44-133",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": null,
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "慢性肾脏病",
+        "diagnosis_code": "N18.9",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [
+        {
+          "rule_id": "R4",
+          "field_path": "lab_items[0].report_no",
+          "basis_doc": "国卫医发〔2018〕25号《远程医疗服务管理规范（试行）》",
+          "basis_clause": "(三)(五) 资料采集（参照原卫生部《远程医疗管理规范（试行）》第十五至十八条）"
+        }
+      ],
+      "expected_basis": [
+        {
+          "rule_id": "R4",
+          "basis_doc": "国卫医发〔2018〕25号《远程医疗服务管理规范（试行）》",
+          "basis_clause": "(三)(五) 资料采集（参照原卫生部《远程医疗管理规范（试行）》第十五至十八条）"
+        }
+      ],
+      "expected_manual": [],
+      "is_negative": true,
+      "source": "脱敏替身 · 手写标注 · 类别=缺三元组",
+      "note": "检验项缺「报告号」"
+    },
+    {
+      "case_id": "GOLD-032",
+      "input": {
+        "request_id": "REQ-GOLD-0032",
+        "region_patient_ref": "RP-GOLD-0032",
+        "source_org": "示例镇卫生院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师甲",
+            "specialty": "肾内科",
+            "title": "副主任医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": "44-133",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0032",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "肌酸激酶",
+            "item_code": "LAB-CK-01",
+            "value": "186",
+            "unit": "U/L",
+            "ref_range": "0-200",
+            "org": null,
+            "performed_at": "2026-03-11",
+            "report_no": null,
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "慢性肾脏病",
+        "diagnosis_code": "N18.9",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [
+        {
+          "rule_id": "R4",
+          "field_path": "lab_items[1].org",
+          "basis_doc": "国卫医发〔2018〕25号《远程医疗服务管理规范（试行）》",
+          "basis_clause": "(三)(五) 资料采集（参照原卫生部《远程医疗管理规范（试行）》第十五至十八条）"
+        },
+        {
+          "rule_id": "R4",
+          "field_path": "lab_items[1].report_no",
+          "basis_doc": "国卫医发〔2018〕25号《远程医疗服务管理规范（试行）》",
+          "basis_clause": "(三)(五) 资料采集（参照原卫生部《远程医疗管理规范（试行）》第十五至十八条）"
+        }
+      ],
+      "expected_basis": [
+        {
+          "rule_id": "R4",
+          "basis_doc": "国卫医发〔2018〕25号《远程医疗服务管理规范（试行）》",
+          "basis_clause": "(三)(五) 资料采集（参照原卫生部《远程医疗管理规范（试行）》第十五至十八条）"
+        },
+        {
+          "rule_id": "R4",
+          "basis_doc": "国卫医发〔2018〕25号《远程医疗服务管理规范（试行）》",
+          "basis_clause": "(三)(五) 资料采集（参照原卫生部《远程医疗管理规范（试行）》第十五至十八条）"
+        }
+      ],
+      "expected_manual": [],
+      "is_negative": true,
+      "source": "脱敏替身 · 手写标注 · 类别=缺三元组",
+      "note": "第二项缺两项：缺项条数与缺项字段一一对应"
+    },
+    {
+      "case_id": "GOLD-033",
+      "input": {
+        "request_id": "REQ-GOLD-0033",
+        "region_patient_ref": "RP-GOLD-0033",
+        "source_org": "示例镇卫生院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师甲",
+            "specialty": "肾内科",
+            "title": "副主任医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [],
+        "diagnosis_name": "慢性肾脏病",
+        "diagnosis_code": "N18.9",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [
+        {
+          "rule_id": "R4",
+          "field_path": "lab_items",
+          "basis_doc": "国卫医发〔2018〕25号《远程医疗服务管理规范（试行）》",
+          "basis_clause": "(三)(五) 资料采集（参照原卫生部《远程医疗管理规范（试行）》第十五至十八条）"
+        }
+      ],
+      "expected_basis": [
+        {
+          "rule_id": "R4",
+          "basis_doc": "国卫医发〔2018〕25号《远程医疗服务管理规范（试行）》",
+          "basis_clause": "(三)(五) 资料采集（参照原卫生部《远程医疗管理规范（试行）》第十五至十八条）"
+        }
+      ],
+      "expected_manual": [],
+      "is_negative": true,
+      "source": "脱敏替身 · 手写标注 · 类别=缺三元组",
+      "note": "无任何检查检验资料：产出一条 R4 缺项，不按空集合通过"
+    },
+    {
+      "case_id": "GOLD-034",
+      "input": {
+        "request_id": "REQ-GOLD-0034",
+        "region_patient_ref": "RP-GOLD-0034",
+        "source_org": "示例镇卫生院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师甲",
+            "specialty": "肾内科",
+            "title": "副主任医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": "44-133",
+            "org": null,
+            "performed_at": null,
+            "report_no": null,
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "慢性肾脏病",
+        "diagnosis_code": "N18.9",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [
+        {
+          "rule_id": "R4",
+          "field_path": "lab_items[0].org",
+          "basis_doc": "国卫医发〔2018〕25号《远程医疗服务管理规范（试行）》",
+          "basis_clause": "(三)(五) 资料采集（参照原卫生部《远程医疗管理规范（试行）》第十五至十八条）"
+        },
+        {
+          "rule_id": "R4",
+          "field_path": "lab_items[0].performed_at",
+          "basis_doc": "国卫医发〔2018〕25号《远程医疗服务管理规范（试行）》",
+          "basis_clause": "(三)(五) 资料采集（参照原卫生部《远程医疗管理规范（试行）》第十五至十八条）"
+        },
+        {
+          "rule_id": "R4",
+          "field_path": "lab_items[0].report_no",
+          "basis_doc": "国卫医发〔2018〕25号《远程医疗服务管理规范（试行）》",
+          "basis_clause": "(三)(五) 资料采集（参照原卫生部《远程医疗管理规范（试行）》第十五至十八条）"
+        }
+      ],
+      "expected_basis": [
+        {
+          "rule_id": "R4",
+          "basis_doc": "国卫医发〔2018〕25号《远程医疗服务管理规范（试行）》",
+          "basis_clause": "(三)(五) 资料采集（参照原卫生部《远程医疗管理规范（试行）》第十五至十八条）"
+        },
+        {
+          "rule_id": "R4",
+          "basis_doc": "国卫医发〔2018〕25号《远程医疗服务管理规范（试行）》",
+          "basis_clause": "(三)(五) 资料采集（参照原卫生部《远程医疗管理规范（试行）》第十五至十八条）"
+        },
+        {
+          "rule_id": "R4",
+          "basis_doc": "国卫医发〔2018〕25号《远程医疗服务管理规范（试行）》",
+          "basis_clause": "(三)(五) 资料采集（参照原卫生部《远程医疗管理规范（试行）》第十五至十八条）"
+        }
+      ],
+      "expected_manual": [],
+      "is_negative": true,
+      "source": "脱敏替身 · 手写标注 · 类别=缺三元组",
+      "note": "三元组全缺：三条独立缺项"
+    },
+    {
+      "case_id": "GOLD-035",
+      "input": {
+        "request_id": "REQ-GOLD-0035",
+        "region_patient_ref": "RP-GOLD-0035",
+        "source_org": "示例镇卫生院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师甲",
+            "specialty": "肾内科",
+            "title": "副主任医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": "44-133",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0001",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "谷丙转氨酶",
+            "item_code": "LAB-ALT-01",
+            "value": "23",
+            "unit": "U/L",
+            "ref_range": "0-40",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0001",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "慢性肾脏病",
+        "diagnosis_code": null,
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [
+        {
+          "rule_id": "R5",
+          "field_path": "diagnosis_code",
+          "basis_doc": "医保发〔2019〕55号《医疗保障定点医疗机构等信息业务编码规则和方法》附件",
+          "basis_clause": "附件 §5 应用要点（编码三层校验：结构 / 字典 / 业务）"
+        }
+      ],
+      "expected_basis": [
+        {
+          "rule_id": "R5",
+          "basis_doc": "医保发〔2019〕55号《医疗保障定点医疗机构等信息业务编码规则和方法》附件",
+          "basis_clause": "附件 §5 应用要点（编码三层校验：结构 / 字典 / 业务）"
+        }
+      ],
+      "expected_manual": [],
+      "is_negative": true,
+      "source": "脱敏替身 · 手写标注 · 类别=诊断只填名称未填代码",
+      "note": "诊断「慢性肾脏病」只填名称未填代码：R5 前置双填检查"
+    },
+    {
+      "case_id": "GOLD-036",
+      "input": {
+        "request_id": "REQ-GOLD-0036",
+        "region_patient_ref": "RP-GOLD-0036",
+        "source_org": "示例镇卫生院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师甲",
+            "specialty": "肾内科",
+            "title": "副主任医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": "44-133",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0001",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "谷丙转氨酶",
+            "item_code": "LAB-ALT-01",
+            "value": "23",
+            "unit": "U/L",
+            "ref_range": "0-40",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0001",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "冠状动脉粥样硬化性心脏病",
+        "diagnosis_code": null,
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [
+        {
+          "rule_id": "R5",
+          "field_path": "diagnosis_code",
+          "basis_doc": "医保发〔2019〕55号《医疗保障定点医疗机构等信息业务编码规则和方法》附件",
+          "basis_clause": "附件 §5 应用要点（编码三层校验：结构 / 字典 / 业务）"
+        }
+      ],
+      "expected_basis": [
+        {
+          "rule_id": "R5",
+          "basis_doc": "医保发〔2019〕55号《医疗保障定点医疗机构等信息业务编码规则和方法》附件",
+          "basis_clause": "附件 §5 应用要点（编码三层校验：结构 / 字典 / 业务）"
+        }
+      ],
+      "expected_manual": [],
+      "is_negative": true,
+      "source": "脱敏替身 · 手写标注 · 类别=诊断只填名称未填代码",
+      "note": "诊断「冠状动脉粥样硬化性心脏病」只填名称未填代码：R5 前置双填检查"
+    },
+    {
+      "case_id": "GOLD-037",
+      "input": {
+        "request_id": "REQ-GOLD-0037",
+        "region_patient_ref": "RP-GOLD-0037",
+        "source_org": "示例镇卫生院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师甲",
+            "specialty": "肾内科",
+            "title": "副主任医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": "44-133",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0001",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "谷丙转氨酶",
+            "item_code": "LAB-ALT-01",
+            "value": "23",
+            "unit": "U/L",
+            "ref_range": "0-40",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0001",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "2型糖尿病",
+        "diagnosis_code": null,
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [
+        {
+          "rule_id": "R5",
+          "field_path": "diagnosis_code",
+          "basis_doc": "医保发〔2019〕55号《医疗保障定点医疗机构等信息业务编码规则和方法》附件",
+          "basis_clause": "附件 §5 应用要点（编码三层校验：结构 / 字典 / 业务）"
+        }
+      ],
+      "expected_basis": [
+        {
+          "rule_id": "R5",
+          "basis_doc": "医保发〔2019〕55号《医疗保障定点医疗机构等信息业务编码规则和方法》附件",
+          "basis_clause": "附件 §5 应用要点（编码三层校验：结构 / 字典 / 业务）"
+        }
+      ],
+      "expected_manual": [],
+      "is_negative": true,
+      "source": "脱敏替身 · 手写标注 · 类别=诊断只填名称未填代码",
+      "note": "诊断「2型糖尿病」只填名称未填代码：R5 前置双填检查"
+    },
+    {
+      "case_id": "GOLD-038",
+      "input": {
+        "request_id": "REQ-GOLD-0038",
+        "region_patient_ref": "RP-GOLD-0038",
+        "source_org": "示例镇卫生院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师甲",
+            "specialty": "肾内科",
+            "title": "副主任医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": "44-133",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0001",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "谷丙转氨酶",
+            "item_code": "LAB-ALT-01",
+            "value": "23",
+            "unit": "U/L",
+            "ref_range": "0-40",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0001",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "高血压心脏病",
+        "diagnosis_code": null,
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [
+        {
+          "rule_id": "R5",
+          "field_path": "diagnosis_code",
+          "basis_doc": "医保发〔2019〕55号《医疗保障定点医疗机构等信息业务编码规则和方法》附件",
+          "basis_clause": "附件 §5 应用要点（编码三层校验：结构 / 字典 / 业务）"
+        }
+      ],
+      "expected_basis": [
+        {
+          "rule_id": "R5",
+          "basis_doc": "医保发〔2019〕55号《医疗保障定点医疗机构等信息业务编码规则和方法》附件",
+          "basis_clause": "附件 §5 应用要点（编码三层校验：结构 / 字典 / 业务）"
+        }
+      ],
+      "expected_manual": [],
+      "is_negative": true,
+      "source": "脱敏替身 · 手写标注 · 类别=诊断只填名称未填代码",
+      "note": "诊断「高血压心脏病」只填名称未填代码：R5 前置双填检查"
+    },
+    {
+      "case_id": "GOLD-039",
+      "input": {
+        "request_id": "REQ-GOLD-0039",
+        "region_patient_ref": "RP-GOLD-0039",
+        "source_org": "示例镇卫生院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师甲",
+            "specialty": "肾内科",
+            "title": "副主任医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": "44-133",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0001",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "谷丙转氨酶",
+            "item_code": "LAB-ALT-01",
+            "value": "23",
+            "unit": "U/L",
+            "ref_range": "0-40",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0001",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "脑梗死后遗症",
+        "diagnosis_code": null,
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [
+        {
+          "rule_id": "R5",
+          "field_path": "diagnosis_code",
+          "basis_doc": "医保发〔2019〕55号《医疗保障定点医疗机构等信息业务编码规则和方法》附件",
+          "basis_clause": "附件 §5 应用要点（编码三层校验：结构 / 字典 / 业务）"
+        }
+      ],
+      "expected_basis": [
+        {
+          "rule_id": "R5",
+          "basis_doc": "医保发〔2019〕55号《医疗保障定点医疗机构等信息业务编码规则和方法》附件",
+          "basis_clause": "附件 §5 应用要点（编码三层校验：结构 / 字典 / 业务）"
+        }
+      ],
+      "expected_manual": [],
+      "is_negative": true,
+      "source": "脱敏替身 · 手写标注 · 类别=诊断只填名称未填代码",
+      "note": "诊断「脑梗死后遗症」只填名称未填代码：R5 前置双填检查"
+    },
+    {
+      "case_id": "GOLD-040",
+      "input": {
+        "request_id": "REQ-GOLD-0040",
+        "region_patient_ref": "RP-GOLD-0040",
+        "source_org": "示例镇卫生院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师甲",
+            "specialty": "肾内科",
+            "title": null
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": "44-133",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0001",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "谷丙转氨酶",
+            "item_code": "LAB-ALT-01",
+            "value": "23",
+            "unit": "U/L",
+            "ref_range": "0-40",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0001",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "慢性肾脏病",
+        "diagnosis_code": "N18.9",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [
+        {
+          "rule_id": "R1",
+          "field_path": "invitation.invited_physician.title",
+          "basis_doc": "国卫医发〔2018〕25号《远程医疗服务管理规范（试行）》",
+          "basis_clause": "(三)远程会诊 步骤 1「发出邀请」"
+        }
+      ],
+      "expected_basis": [
+        {
+          "rule_id": "R1",
+          "basis_doc": "国卫医发〔2018〕25号《远程医疗服务管理规范（试行）》",
+          "basis_clause": "(三)远程会诊 步骤 1「发出邀请」"
+        }
+      ],
+      "expected_manual": [],
+      "is_negative": true,
+      "source": "脱敏替身 · 手写标注 · 类别=缺拟邀请医师职称与任职资格",
+      "note": "五要素缺「技术职务任职资格」：与任务 1 竖切同型"
+    },
+    {
+      "case_id": "GOLD-041",
+      "input": {
+        "request_id": "REQ-GOLD-0041",
+        "region_patient_ref": "RP-GOLD-0041",
+        "source_org": "示例镇卫生院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": null,
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师甲",
+            "specialty": "肾内科",
+            "title": null
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": "44-133",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0001",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "谷丙转氨酶",
+            "item_code": "LAB-ALT-01",
+            "value": "23",
+            "unit": "U/L",
+            "ref_range": "0-40",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0001",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "慢性肾脏病",
+        "diagnosis_code": "N18.9",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [
+        {
+          "rule_id": "R1",
+          "field_path": "invitation.purpose",
+          "basis_doc": "国卫医发〔2018〕25号《远程医疗服务管理规范（试行）》",
+          "basis_clause": "(三)远程会诊 步骤 1「发出邀请」"
+        },
+        {
+          "rule_id": "R1",
+          "field_path": "invitation.invited_physician.title",
+          "basis_doc": "国卫医发〔2018〕25号《远程医疗服务管理规范（试行）》",
+          "basis_clause": "(三)远程会诊 步骤 1「发出邀请」"
+        }
+      ],
+      "expected_basis": [
+        {
+          "rule_id": "R1",
+          "basis_doc": "国卫医发〔2018〕25号《远程医疗服务管理规范（试行）》",
+          "basis_clause": "(三)远程会诊 步骤 1「发出邀请」"
+        },
+        {
+          "rule_id": "R1",
+          "basis_doc": "国卫医发〔2018〕25号《远程医疗服务管理规范（试行）》",
+          "basis_clause": "(三)远程会诊 步骤 1「发出邀请」"
+        }
+      ],
+      "expected_manual": [],
+      "is_negative": true,
+      "source": "脱敏替身 · 手写标注 · 类别=缺拟邀请医师职称与任职资格",
+      "note": "五要素缺两项：缺项条数与缺失字段一一对应（按字段路径稳定排序）"
+    },
+    {
+      "case_id": "GOLD-042",
+      "input": {
+        "request_id": "REQ-GOLD-0042",
+        "region_patient_ref": "RP-GOLD-0042",
+        "source_org": "示例镇卫生院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": null,
+          "invited_physician": {
+            "name": "示例医师甲",
+            "specialty": "肾内科",
+            "title": null
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": "44-133",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0001",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "谷丙转氨酶",
+            "item_code": "LAB-ALT-01",
+            "value": "23",
+            "unit": "U/L",
+            "ref_range": "0-40",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0001",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "慢性肾脏病",
+        "diagnosis_code": "N18.9",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [
+        {
+          "rule_id": "R1",
+          "field_path": "invitation.record_summary",
+          "basis_doc": "国卫医发〔2018〕25号《远程医疗服务管理规范（试行）》",
+          "basis_clause": "(三)远程会诊 步骤 1「发出邀请」"
+        },
+        {
+          "rule_id": "R1",
+          "field_path": "invitation.invited_physician.title",
+          "basis_doc": "国卫医发〔2018〕25号《远程医疗服务管理规范（试行）》",
+          "basis_clause": "(三)远程会诊 步骤 1「发出邀请」"
+        }
+      ],
+      "expected_basis": [
+        {
+          "rule_id": "R1",
+          "basis_doc": "国卫医发〔2018〕25号《远程医疗服务管理规范（试行）》",
+          "basis_clause": "(三)远程会诊 步骤 1「发出邀请」"
+        },
+        {
+          "rule_id": "R1",
+          "basis_doc": "国卫医发〔2018〕25号《远程医疗服务管理规范（试行）》",
+          "basis_clause": "(三)远程会诊 步骤 1「发出邀请」"
+        }
+      ],
+      "expected_manual": [],
+      "is_negative": true,
+      "source": "脱敏替身 · 手写标注 · 类别=缺拟邀请医师职称与任职资格",
+      "note": "五要素缺两项：病历摘要与任职资格"
+    },
+    {
+      "case_id": "GOLD-043",
+      "input": {
+        "request_id": "REQ-GOLD-0043",
+        "region_patient_ref": "RP-GOLD-0043",
+        "source_org": "示例镇卫生院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师甲",
+            "specialty": "肾内科",
+            "title": "副主任医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-ENZ",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": "44-133",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0043",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "血清肌酐(酶法)",
+            "item_code": "LAB-CREA-RATE",
+            "value": "23",
+            "unit": "U/L",
+            "ref_range": "0-40",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0043",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "慢性肾脏病",
+        "diagnosis_code": "N18.9",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [],
+      "expected_basis": [],
+      "expected_manual": [
+        "same_name_different_item"
+      ],
+      "is_negative": true,
+      "source": "脱敏替身 · 手写标注 · 类别=同名不同检验项",
+      "note": "酶法与速率法同名不同方法：候选多于一个 → 归并层不选，标「需人工确认」并列出候选（任务 10）；规则层无缺项"
+    },
+    {
+      "case_id": "GOLD-044",
+      "input": {
+        "request_id": "REQ-GOLD-0044",
+        "region_patient_ref": "RP-GOLD-0044",
+        "source_org": "示例镇卫生院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师甲",
+            "specialty": "肾内科",
+            "title": "副主任医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "谷丙转氨酶",
+            "item_code": "LAB-ALT-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": "44-133",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0044",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "谷丙转氨酶",
+            "item_code": "LAB-ALT-IFCC",
+            "value": "23",
+            "unit": "U/L",
+            "ref_range": "0-40",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0044",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "慢性肾脏病",
+        "diagnosis_code": "N18.9",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [],
+      "expected_basis": [],
+      "expected_manual": [
+        "same_name_different_item"
+      ],
+      "is_negative": true,
+      "source": "脱敏替身 · 手写标注 · 类别=同名不同检验项",
+      "note": "同名不同检测平台：候选多于一个 → 归并层不选，标「需人工确认」并列出候选（任务 10）；规则层无缺项"
+    },
+    {
+      "case_id": "GOLD-045",
+      "input": {
+        "request_id": "REQ-GOLD-0045",
+        "region_patient_ref": "RP-GOLD-0045",
+        "source_org": "示例镇卫生院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师甲",
+            "specialty": "肾内科",
+            "title": "副主任医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "肌酸激酶",
+            "item_code": "LAB-CK-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": "44-133",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0045",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "肌酸激酶",
+            "item_code": "LAB-CK-MB",
+            "value": "23",
+            "unit": "U/L",
+            "ref_range": "0-40",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0045",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "慢性肾脏病",
+        "diagnosis_code": "N18.9",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [],
+      "expected_basis": [],
+      "expected_manual": [
+        "same_name_different_item"
+      ],
+      "is_negative": true,
+      "source": "脱敏替身 · 手写标注 · 类别=同名不同检验项",
+      "note": "同名不同亚型口径：候选多于一个 → 归并层不选，标「需人工确认」并列出候选（任务 10）；规则层无缺项"
+    },
+    {
+      "case_id": "GOLD-046",
+      "input": {
+        "request_id": "REQ-GOLD-0046",
+        "region_patient_ref": "RP-GOLD-0046",
+        "source_org": "示例镇卫生院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师甲",
+            "specialty": "肾内科",
+            "title": "副主任医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "空腹血糖",
+            "item_code": "LAB-GLU-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": "44-133",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0046",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "空腹血糖",
+            "item_code": "LAB-GLU-HEX",
+            "value": "23",
+            "unit": "U/L",
+            "ref_range": "0-40",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0046",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "慢性肾脏病",
+        "diagnosis_code": "N18.9",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [],
+      "expected_basis": [],
+      "expected_manual": [
+        "same_name_different_item"
+      ],
+      "is_negative": true,
+      "source": "脱敏替身 · 手写标注 · 类别=同名不同检验项",
+      "note": "同名不同方法学：候选多于一个 → 归并层不选，标「需人工确认」并列出候选（任务 10）；规则层无缺项"
+    },
+    {
+      "case_id": "GOLD-047",
+      "input": {
+        "request_id": "REQ-GOLD-0047",
+        "region_patient_ref": "RP-GOLD-0047",
+        "source_org": "示例镇卫生院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师甲",
+            "specialty": "肾内科",
+            "title": "副主任医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": "44-133",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0047",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-02",
+            "value": "23",
+            "unit": "U/L",
+            "ref_range": "0-40",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0047",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "慢性肾脏病",
+        "diagnosis_code": "N18.9",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [],
+      "expected_basis": [],
+      "expected_manual": [
+        "same_name_different_item"
+      ],
+      "is_negative": true,
+      "source": "脱敏替身 · 手写标注 · 类别=同名不同检验项",
+      "note": "同名不同机构项目编码：候选多于一个 → 归并层不选，标「需人工确认」并列出候选（任务 10）；规则层无缺项"
+    },
+    {
+      "case_id": "GOLD-048",
+      "input": {
+        "request_id": "REQ-GOLD-0048",
+        "region_patient_ref": "RP-GOLD-0048",
+        "source_org": "示例镇卫生院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师甲",
+            "specialty": "肾内科",
+            "title": "副主任医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "糖化血红蛋白",
+            "item_code": "LAB-HBA1C-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": "44-133",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0048",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "糖化血红蛋白",
+            "item_code": "LAB-HBA1C-02",
+            "value": "23",
+            "unit": "U/L",
+            "ref_range": "0-40",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0048",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "慢性肾脏病",
+        "diagnosis_code": "N18.9",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [],
+      "expected_basis": [],
+      "expected_manual": [
+        "same_name_different_item"
+      ],
+      "is_negative": true,
+      "source": "脱敏替身 · 手写标注 · 类别=同名不同检验项",
+      "note": "同名不同参考口径：候选多于一个 → 归并层不选，标「需人工确认」并列出候选（任务 10）；规则层无缺项"
+    },
+    {
+      "case_id": "GOLD-049",
+      "input": {
+        "request_id": "REQ-GOLD-0049",
+        "region_patient_ref": "RP-GOLD-0049",
+        "source_org": "示例镇卫生院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师甲",
+            "specialty": "肾内科",
+            "title": "副主任医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "低密度脂蛋白",
+            "item_code": "LAB-LDL-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": "44-133",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0049",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "低密度脂蛋白胆固醇",
+            "item_code": "LAB-LDL-D",
+            "value": "23",
+            "unit": "U/L",
+            "ref_range": "0-40",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0049",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "慢性肾脏病",
+        "diagnosis_code": "N18.9",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [],
+      "expected_basis": [],
+      "expected_manual": [
+        "same_name_different_item"
+      ],
+      "is_negative": true,
+      "source": "脱敏替身 · 手写标注 · 类别=同名不同检验项",
+      "note": "近似同名需消歧：候选多于一个 → 归并层不选，标「需人工确认」并列出候选（任务 10）；规则层无缺项"
+    },
+    {
+      "case_id": "GOLD-050",
+      "input": {
+        "request_id": "REQ-GOLD-0050",
+        "region_patient_ref": "RP-GOLD-0050",
+        "source_org": "示例镇卫生院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师甲",
+            "specialty": "肾内科",
+            "title": "副主任医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "尿酸",
+            "item_code": "LAB-UA-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": "44-133",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0050",
+            "unit_split_applied": true
+          },
+          {
+            "item_name": "尿酸",
+            "item_code": "LAB-UA-02",
+            "value": "23",
+            "unit": "U/L",
+            "ref_range": "0-40",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0050",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "慢性肾脏病",
+        "diagnosis_code": "N18.9",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [],
+      "expected_basis": [],
+      "expected_manual": [
+        "same_name_different_item"
+      ],
+      "is_negative": true,
+      "source": "脱敏替身 · 手写标注 · 类别=同名不同检验项",
+      "note": "同名不同稀释倍数：候选多于一个 → 归并层不选，标「需人工确认」并列出候选（任务 10）；规则层无缺项"
+    },
+    {
+      "case_id": "GOLD-051",
+      "input": {
+        "request_id": "REQ-GOLD-051",
+        "region_patient_ref": "RP-GOLD-051",
+        "source_org": "示例镇卫生院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师甲",
+            "specialty": "肾内科",
+            "title": "副主任医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": null,
+            "ref_range": "44-133",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0051",
+            "unit_split_applied": null
+          }
+        ],
+        "diagnosis_name": "慢性肾脏病",
+        "diagnosis_code": "N18.9",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [],
+      "expected_basis": [],
+      "expected_manual": [
+        "unit_missing"
+      ],
+      "is_negative": true,
+      "source": "脱敏替身 · 手写标注 · 类别=单位缺失或字典外不可换算",
+      "note": "单位列缺失且值内无单位可拆：标「值单位待人工确认」，不按默认单位补齐"
+    },
+    {
+      "case_id": "GOLD-052",
+      "input": {
+        "request_id": "REQ-GOLD-052",
+        "region_patient_ref": "RP-GOLD-052",
+        "source_org": "示例镇卫生院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师甲",
+            "specialty": "肾内科",
+            "title": "副主任医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "谷丙转氨酶",
+            "item_code": "LAB-ALT-01",
+            "value": "23 U/L",
+            "unit": null,
+            "ref_range": "0-40",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0052",
+            "unit_split_applied": null
+          }
+        ],
+        "diagnosis_name": "慢性肾脏病",
+        "diagnosis_code": "N18.9",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [],
+      "expected_basis": [],
+      "expected_manual": [
+        "unit_missing"
+      ],
+      "is_negative": true,
+      "source": "脱敏替身 · 手写标注 · 类别=单位缺失或字典外不可换算",
+      "note": "值单位同格但未拆分成功（模拟取数层拆不动的情形）：单位保持缺失并标待人工确认"
+    },
+    {
+      "case_id": "GOLD-053",
+      "input": {
+        "request_id": "REQ-GOLD-053",
+        "region_patient_ref": "RP-GOLD-053",
+        "source_org": "示例镇卫生院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师甲",
+            "specialty": "肾内科",
+            "title": "副主任医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "肌酸激酶",
+            "item_code": "LAB-CK-01",
+            "value": "186",
+            "unit": "KU/L",
+            "ref_range": "0-200",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0053",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "慢性肾脏病",
+        "diagnosis_code": "N18.9",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [],
+      "expected_basis": [],
+      "expected_manual": [
+        "unit_unconvertible"
+      ],
+      "is_negative": true,
+      "source": "脱敏替身 · 手写标注 · 类别=单位缺失或字典外不可换算",
+      "note": "单位 KU/L 在院内换算字典外：拒识不换算、转人工（任务 27），不取近似值"
+    },
+    {
+      "case_id": "GOLD-054",
+      "input": {
+        "request_id": "REQ-GOLD-054",
+        "region_patient_ref": "RP-GOLD-054",
+        "source_org": "示例镇卫生院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师甲",
+            "specialty": "肾内科",
+            "title": "副主任医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "1.1",
+            "unit": "mg/dl",
+            "ref_range": "44-133",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0054",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "慢性肾脏病",
+        "diagnosis_code": "N18.9",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [],
+      "expected_basis": [],
+      "expected_manual": [
+        "unit_unconvertible"
+      ],
+      "is_negative": true,
+      "source": "脱敏替身 · 手写标注 · 类别=单位缺失或字典外不可换算",
+      "note": "mg/dl 需换算为 umol/L 但字典未登记配对：宁可标待人工确认，不悄悄改数"
+    },
+    {
+      "case_id": "GOLD-055",
+      "input": {
+        "request_id": "REQ-GOLD-055",
+        "region_patient_ref": "RP-GOLD-055",
+        "source_org": "示例镇卫生院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师甲",
+            "specialty": "肾内科",
+            "title": "副主任医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "促甲状腺激素",
+            "item_code": "LAB-TSH-01",
+            "value": "2.5",
+            "unit": "U/G",
+            "ref_range": "0-4.2",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0055",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "慢性肾脏病",
+        "diagnosis_code": "N18.9",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [],
+      "expected_basis": [],
+      "expected_manual": [
+        "unit_unconvertible"
+      ],
+      "is_negative": true,
+      "source": "脱敏替身 · 手写标注 · 类别=单位缺失或字典外不可换算",
+      "note": "U/G 字典外单位：保留原值并标「单位不可换算 · 需人工确认」"
+    },
+    {
+      "case_id": "GOLD-056",
+      "input": {
+        "request_id": "REQ-GOLD-056",
+        "region_patient_ref": "RP-GOLD-056",
+        "source_org": "示例镇卫生院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师甲",
+            "specialty": "肾内科",
+            "title": "副主任医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": "nmol/L·h",
+            "ref_range": "44-133",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-0056",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "慢性肾脏病",
+        "diagnosis_code": "N18.9",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [],
+      "expected_basis": [],
+      "expected_manual": [
+        "unit_unconvertible"
+      ],
+      "is_negative": true,
+      "source": "脱敏替身 · 手写标注 · 类别=单位缺失或字典外不可换算",
+      "note": "生造单位写法：字典外一律拒识，不静默替换"
+    },
+    {
+      "case_id": "GOLD-057",
+      "input": {
+        "request_id": "REQ-GOLD-057",
+        "region_patient_ref": "RP-GOLD-057",
+        "source_org": "示例镇卫生院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师甲",
+            "specialty": "肾内科",
+            "title": "副主任医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": "<0.4 或 >7.0",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-057",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "慢性肾脏病",
+        "diagnosis_code": "N18.9",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [],
+      "expected_basis": [],
+      "expected_manual": [
+        "ref_range_not_normalized"
+      ],
+      "is_negative": true,
+      "source": "脱敏替身 · 手写标注 · 类别=参考区间反写",
+      "note": "反写区间不做区间拆分（任务 28 明令）：原样保留并标「未归一」"
+    },
+    {
+      "case_id": "GOLD-058",
+      "input": {
+        "request_id": "REQ-GOLD-058",
+        "region_patient_ref": "RP-GOLD-058",
+        "source_org": "示例镇卫生院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师甲",
+            "specialty": "肾内科",
+            "title": "副主任医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": "200-0",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-058",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "慢性肾脏病",
+        "diagnosis_code": "N18.9",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [],
+      "expected_basis": [],
+      "expected_manual": [
+        "ref_range_not_normalized"
+      ],
+      "is_negative": true,
+      "source": "脱敏替身 · 手写标注 · 类别=参考区间反写",
+      "note": "上下限反写：不按语义猜，保留原值标未归一"
+    },
+    {
+      "case_id": "GOLD-059",
+      "input": {
+        "request_id": "REQ-GOLD-059",
+        "region_patient_ref": "RP-GOLD-059",
+        "source_org": "示例镇卫生院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师甲",
+            "specialty": "肾内科",
+            "title": "副主任医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": ">5.1",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-059",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "慢性肾脏病",
+        "diagnosis_code": "N18.9",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [],
+      "expected_basis": [],
+      "expected_manual": [
+        "ref_range_not_normalized"
+      ],
+      "is_negative": true,
+      "source": "脱敏替身 · 手写标注 · 类别=参考区间反写",
+      "note": "单侧上限：无下限语义，原样保留标未归一"
+    },
+    {
+      "case_id": "GOLD-060",
+      "input": {
+        "request_id": "REQ-GOLD-060",
+        "region_patient_ref": "RP-GOLD-060",
+        "source_org": "示例镇卫生院",
+        "received_at": "2026-03-12 08:00",
+        "invitation": {
+          "invitation_reason": "慢性肾脏病合并难治性高血压，需上级医院专科意见",
+          "purpose": "评估是否需调整为血液透析通路并指导用药",
+          "schedule": "2026-03-12 上午 09:30",
+          "record_summary": "患者男，62 岁，反复乏力 3 个月，血压最高 180/100 mmHg，肾功能指标持续异常，基层已启动转诊评估。",
+          "invited_physician": {
+            "name": "示例医师甲",
+            "specialty": "肾内科",
+            "title": "副主任医师"
+          }
+        },
+        "decision": null,
+        "return_reason": null,
+        "response_author": null,
+        "author_role": null,
+        "signature_present": null,
+        "report_attached": null,
+        "lab_items": [
+          {
+            "item_name": "血清肌酐",
+            "item_code": "LAB-CREA-01",
+            "value": "96",
+            "unit": "umol/L",
+            "ref_range": "<3.5",
+            "org": "示例镇卫生院",
+            "performed_at": "2026-03-11",
+            "report_no": "SAMPLE-RPT-060",
+            "unit_split_applied": true
+          }
+        ],
+        "diagnosis_name": "慢性肾脏病",
+        "diagnosis_code": "N18.9",
+        "agreement_present": true,
+        "realname_verified": true,
+        "informed_consent": true,
+        "source_format": "xlsx",
+        "alias_resolution": [],
+        "unit_conversion_applied": []
+      },
+      "expected_verdict": [],
+      "expected_basis": [],
+      "expected_manual": [
+        "ref_range_not_normalized"
+      ],
+      "is_negative": true,
+      "source": "脱敏替身 · 手写标注 · 类别=参考区间反写",
+      "note": "单侧下限：无上限语义，原样保留标未归一"
+    }
+  ]
+}

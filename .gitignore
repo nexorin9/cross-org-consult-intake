@@ -1,0 +1,37 @@
+# 运行时数据与产物（不入库）
+out/
+data/
+logs/
+*.log
+*.db
+*.sqlite
+*.sqlite3
+
+# 凭据（凭据一律从环境变量读，.env 不入库）
+.env
+.env.local
+
+# 构建产物
+target/
+dist/
+build/
+node_modules/
+.next/
+.nuxt/
+coverage/
+
+# 缓存
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+
+# round 元数据（属 round 根，不进项目子目录）
+score.json
+task.json
+progress.txt
+
+# 注意：qrcode.jpg 属于 README 关注区块素材，**不得**排除

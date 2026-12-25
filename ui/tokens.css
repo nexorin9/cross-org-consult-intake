@@ -1,0 +1,183 @@
+/* ==========================================================================
+   跨机构会诊受理系统 · 设计令牌（唯一真源）
+   --------------------------------------------------------------------------
+   规则：
+   - 本文件是全项目颜色 / 字号 / 间距 / 圆角 / 阴影 / 动效的唯一真源。
+   - 界面代码（ui/app.css、ui/app.js、ui/index.html）一律 var(--token) 引用，
+     除 0 / 1px / 100% 外不得出现裸色值与裸字号。
+   - 依据硬约束：uis/UI_BASELINE.md（中性色与语义四色取自其原文）。
+   - 语义色不得挪用为装饰色；状态不靠颜色单独承载，必须同时有图标或文字。
+   ========================================================================== */
+
+:root {
+  /* === 中性层：先建灰阶，再上语义色 ================================ */
+  --color-bg-page: #F7F8F8;          /* 页面背景：比纯白柔和，长时间看不刺眼 */
+  --color-bg-card: #FFFFFF;          /* 卡片背景：靠 hairline 与轻阴影分层 */
+  --color-bg-subtle: #F1F3F4;        /* 表头、次级区块底色 */
+  --color-bg-hover: #EDF1F2;         /* 表格行悬停 */
+  --color-bg-selected: #E6F0F1;      /* 选中行 */
+  --color-border: #E3E7EA;           /* 分隔线 1px */
+  --color-border-strong: #CFD6DA;    /* 输入框描边、强调分隔 */
+  --color-text-primary: #1A1F24;     /* 主文字：不用纯黑 */
+  --color-text-secondary: #5B6670;   /* 次要文字：说明 / 时间 / 来源 */
+  --color-text-placeholder: #98A2AC; /* 仅 placeholder 与禁用态 */
+  --color-text-inverse: #FFFFFF;     /* 深色底上的文字 */
+  --color-text-disabled: #98A2AC;    /* 禁用态文字 */
+
+  /* === 主色：机构识别色（深青），只用于主按钮 / 选中态 / 关键数据 ==== */
+  --color-primary: #0E5A66;
+  --color-primary-hover: #0C4A55;
+  --color-primary-active: #0A3C45;
+  --color-primary-subtle: #E6F0F1;
+  --color-on-primary: #FFFFFF;
+  --color-ring: #0E5A66;             /* 焦点环 */
+
+  /* === 语义四色：状态专用，不得挪用为装饰 ========================== */
+  --color-danger: #B42318;           /* 违规 / 失败 / 阻断项，必须处理 */
+  --color-danger-hover: #912018;
+  --color-danger-subtle: #FEF3F2;
+  --color-on-danger: #FFFFFF;
+
+  --color-warning: #B54708;          /* 待确认 / 临界 / 口径待确认 */
+  --color-warning-subtle: #FFFAEB;
+  --color-on-warning: #FFFFFF;
+
+  --color-success: #067647;          /* 通过 / 已闭环 / 写回成功 */
+  --color-success-subtle: #ECFDF3;
+  --color-on-success: #FFFFFF;
+
+  --color-info: #175CD3;             /* 提示 / 说明 / 依据出处 */
+  --color-info-subtle: #EFF8FF;
+  --color-on-info: #FFFFFF;
+
+  /* === 降级态：模型未参与，紫条标识（第五个语义色，不再加第六个） ==== */
+  --color-degraded: #5925DC;
+  --color-degraded-subtle: #F6F3FF;
+  --color-on-degraded: #FFFFFF;
+
+  /* === 字体栈：中文系统字体栈，院内网不联网加载 ===================== */
+  --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC",
+    "HarmonyOS Sans SC", "Source Han Sans SC", "Microsoft YaHei",
+    system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --numeric-variant: tabular-nums;   /* 数值列等宽对齐 */
+
+  /* === 字号阶梯：界面密度高于内容站，基数 14；Web 端一律 rem ========= */
+  --text-2xs: 0.6875rem;             /* 11px 辅助标记 / 单位 / 轴标签 */
+  --text-xs: 0.75rem;                /* 12px 表头 / 辅助说明 / 标签 */
+  --text-sm: 0.8125rem;              /* 13px 表格正文 / 紧凑列表 */
+  --text-base: 0.875rem;             /* 14px 正文 / 表单 / 按钮 */
+  --text-lg: 1rem;                   /* 16px 区块标题 / 强调正文 */
+  --text-xl: 1.25rem;                /* 20px 小节标题 */
+  --text-2xl: 1.625rem;              /* 26px 页面主标题 */
+  --text-3xl: 2rem;                  /* 32px 概览数字 */
+
+  /* === 行高与字重（700 以上在中文里会糊） ============================ */
+  --leading-tight: 1.25;             /* 标题 */
+  --leading-normal: 1.5;             /* 正文 */
+  --leading-table: 1.35;             /* 表格 */
+  --leading-number: 1.1;             /* 数字卡片 */
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+
+  /* === 间距：4 为基数，8 为主格 ====================================== */
+  --space-1: 4px;                    /* 图标与文字间距 */
+  --space-2: 8px;                    /* 相邻控件 / 紧凑单元格 */
+  --space-3: 12px;                   /* 表单行内间距 */
+  --space-4: 16px;                   /* 卡片内边距 / 常规区块间距 */
+  --space-5: 20px;                   /* 宽松卡片内边距 */
+  --space-6: 24px;                   /* 区块之间 */
+  --space-8: 32px;                   /* 大区块之间 */
+  --space-10: 40px;                  /* 页面顶部留白 */
+
+  /* === 圆角：分卡片 / 浮层 / 模态三级 ================================= */
+  --radius-sm: 4px;                  /* 标签 / 小徽标 */
+  --radius-md: 6px;                  /* 按钮 / 输入框 */
+  --radius-lg: 10px;                 /* 卡片 / 面板 */
+  --radius-pill: 999px;              /* 状态胶囊 */
+
+  /* === 阴影：轻分层，不做玻璃拟态、不做霓虹描边 ======================= */
+  --shadow-card: 0 1px 2px rgba(26, 31, 36, 0.06);
+  --shadow-overlay: 0 4px 12px rgba(26, 31, 36, 0.12);
+  --shadow-modal: 0 12px 32px rgba(26, 31, 36, 0.18);
+
+  /* === 描边宽度：hairline 唯一例外 =================================== */
+  --border-width: 1px;
+
+  /* === 动效四档 + 缓动 =============================================== */
+  --dur-1: 120ms;                    /* 按钮按下 / 开关 / 勾选 */
+  --dur-2: 180ms;                    /* 悬停 / 展开 / tooltip */
+  --dur-3: 240ms;                    /* 面板 / 抽屉 / 弹窗 */
+  --dur-4: 320ms;                    /* 路由切换 / 视图过渡 */
+  --ease-enter: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-exit: cubic-bezier(0.4, 0, 1, 1);
+  --ease-move: ease-in-out;
+
+  /* === 焦点可见：不允许 outline: none 了事 =========================== */
+  --focus-ring-width: 2px;
+  --focus-ring-offset: 2px;
+
+  /* === 版式尺寸：左侧栏 240px，内容最大宽 1280px ===================== */
+  --layout-sidebar-width: 240px;
+  --layout-content-max: 1280px;
+  --layout-page-padding: 24px;
+  --layout-panel-width: 420px;
+  --layout-queue-width: 420px;     /* 受理台左列：待受理列表宽度 */
+
+  /* === 表格密度：核查类产品的主界面 ================================== */
+  --table-header-height: 40px;
+  --table-row-height: 36px;
+  --table-row-height-compact: 32px;
+  --table-row-height-clickable: 44px;
+
+  /* === 层级 =========================================================== */
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-overlay: 300;
+  --z-modal: 400;
+  --z-toast: 500;
+}
+
+/* --------------------------------------------------------------------------
+   全局基础层：只放与令牌直接相关的全局契约，组件样式写在 ui/app.css
+   -------------------------------------------------------------------------- */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  line-height: var(--leading-normal);
+  color: var(--color-text-primary);
+  background-color: var(--color-bg-page);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 焦点可见：键盘用户必须看得见落点 */
+:focus-visible {
+  outline: var(--focus-ring-width) solid var(--color-ring);
+  outline-offset: var(--focus-ring-offset);
+}
+
+/* 降级：尊重系统的减少动态偏好 —— 时长归零，只保留透明度变化 */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-1: 0ms;
+    --dur-2: 0ms;
+    --dur-3: 0ms;
+    --dur-4: 0ms;
+    --ease-enter: linear;
+    --ease-exit: linear;
+    --ease-move: linear;
+  }
+}

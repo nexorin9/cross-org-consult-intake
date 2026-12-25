@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>跨机构会诊受理系统 · 受理台</title>
+<!-- 令牌唯一真源在 tokens.css；本文件不定义任何颜色与字号 -->
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<!--
+  受理台视觉骨架（灰度骨架期）
+  ---------------------------------------------------------------
+  - 一屏一个主角：右列「受理侧栏」是视觉重心，左列待受理列表只做导航。
+  - 七态齐备：默认 / 悬停 / 按下 / 焦点可见 / 禁用 / 加载 / 空 / 错。
+  - 骨架期不接业务逻辑：页面里的申请、缺项、依据都是静态样例；
+    顶栏「原型视图」分段控件只切换静态形态，接数据时（任务 57）移除。
+  - 图标为本地打包的 Lucide 线性图标（24×24 / stroke 2 / round cap），
+    以 <symbol> 精灵形式内联，避免运行时请求外部文件；同源副本见 ui/icons/lucide-sprite.svg。
+-->
+<body data-view="ready">
+
+<!-- ===================== 图标精灵（Lucide 风格，本地打包） ===================== -->
+<svg class="icon-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="icon-inbox" viewBox="0 0 24 24"><path d="M22 12h-6l-2 3h-4l-2-3H2"/><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></symbol>
+  <symbol id="icon-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+  <symbol id="icon-refresh-cw" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></symbol>
+  <symbol id="icon-chevron-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+  <symbol id="icon-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+  <symbol id="icon-file-text" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v5h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></symbol>
+  <symbol id="icon-alert-triangle" viewBox="0 0 24 24"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></symbol>
+  <symbol id="icon-check-circle" viewBox="0 0 24 24"><path d="M21.801 10A10 10 0 1 1 17 3.335"/><path d="m9 11 3 3L22 4"/></symbol>
+  <symbol id="icon-x-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></symbol>
+  <symbol id="icon-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
+  <symbol id="icon-clipboard-check" viewBox="0 0 24 24"><rect width="8" height="4" x="8" y="2" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></symbol>
+  <symbol id="icon-corner-up-left" viewBox="0 0 24 24"><path d="m9 14-5-5 5-5"/><path d="M20 20v-7a4 4 0 0 0-4-4H4"/></symbol>
+  <symbol id="icon-wifi-off" viewBox="0 0 24 24"><path d="M12 20h.01"/><path d="M8.5 16.429a5 5 0 0 1 7 0"/><path d="M5 12.859a10 10 0 0 1 5.17-2.69"/><path d="M19 12.859a10 10 0 0 0-2.007-1.523"/><path d="M2 8.82a15 15 0 0 1 4.177-2.643"/><path d="M22 8.82a15 15 0 0 0-11.288-3.764"/><path d="m2 2 20 20"/></symbol>
+  <symbol id="icon-user" viewBox="0 0 24 24"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
+  <symbol id="icon-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></symbol>
+  <symbol id="icon-building-2" viewBox="0 0 24 24"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h1"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-1"/><path d="M10 6h4"/><path d="M10 10h4"/><path d="M10 14h4"/><path d="M10 18h4"/></symbol>
+  <symbol id="icon-rotate-ccw" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></symbol>
+  <symbol id="icon-quote" viewBox="0 0 24 24"><path d="M3 21c3 0 7-1 7-8V5c0-1.25-.756-2.017-2-2H4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2 1 0 1 0 1 1v1c0 1-1 2-2 2s-1 .008-1 1.031V20c0 1 0 1 1 1z"/><path d="M15 21c3 0 7-1 7-8V5c0-1.25-.757-2.017-2-2h-4c-1.25 0-2 .75-2 1.972V11c0 1.25.75 2 2 2h.75c0 2.25.25 4-2.75 4v3c0 1 0 1 1 1z"/></symbol>
+  <symbol id="icon-bell" viewBox="0 0 24 24"><path d="M10.268 21a2 2 0 0 0 3.464 0"/><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"/></symbol>
+  <symbol id="icon-columns" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M15 3v18"/></symbol>
+  <symbol id="icon-calendar-clock" viewBox="0 0 24 24"><path d="M21 7.5V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h6"/><path d="M3 10h18"/><path d="M8 2v4"/><path d="M16 2v4"/><circle cx="18" cy="18" r="4"/><path d="M18 16.5V18l1.5 1"/></symbol>
+  <symbol id="icon-filter" viewBox="0 0 24 24"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></symbol>
+  <symbol id="icon-send" viewBox="0 0 24 24"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></symbol>
+  <symbol id="icon-shield-check" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="icon-file-check-2" viewBox="0 0 24 24"><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M4 22h14a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v4"/><path d="M2 13h8"/><path d="m2 22 3-3"/><path d="m3 19 3-3 3 3"/><path d="M16 19h6"/></symbol>
+  <symbol id="icon-stethoscope" viewBox="0 0 24 24"><path d="M11 2v2"/><path d="M5 2v2"/><path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V5a2 2 0 0 0-2-2h-1"/><path d="M8 15a6 6 0 0 0 12 0v-3"/><circle cx="20" cy="10" r="2"/></symbol>
+  <symbol id="icon-circle-dot" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="1"/></symbol>
+</svg>
+
+<div class="app">
+
+  <!-- ============================ 顶栏 ============================ -->
+  <header class="topbar">
+    <div class="topbar__brand">
+      <span class="topbar__mark" aria-hidden="true">
+        <svg class="icon" aria-hidden="true"><use href="#icon-stethoscope"/></svg>
+      </span>
+      <div class="topbar__names">
+        <h1 class="topbar__title">跨机构会诊受理系统</h1>
+        <p class="topbar__sub">受理台 · 上级医院机构外（远程）会诊受理侧</p>
+      </div>
+    </div>
+
+    <div class="topbar__meta">
+      <span class="conn" role="status">
+        <svg class="icon" aria-hidden="true"><use href="#icon-circle-dot"/></svg>
+        区域平台 · 已连接
+      </span>
+      <span class="topbar__divider" aria-hidden="true"></span>
+      <span class="user">
+        <svg class="icon" aria-hidden="true"><use href="#icon-user"/></svg>
+        <span class="user__name">会诊协调员</span>
+        <span class="user__role">受理岗</span>
+      </span>
+    </div>
+
+    <!-- 骨架期专用：静态形态切换器。接数据后（任务 57）整块移除。 -->
+    <div class="viewswitch" role="group" aria-label="原型视图（骨架期工具，接数据后移除）">
+      <span class="viewswitch__label">原型视图</span>
+      <button type="button" class="viewswitch__btn" data-view-target="ready" aria-pressed="true">正常</button>
+      <button type="button" class="viewswitch__btn" data-view-target="loading" aria-pressed="false">加载</button>
+      <button type="button" class="viewswitch__btn" data-view-target="empty" aria-pressed="false">空</button>
+      <button type="button" class="viewswitch__btn" data-view-target="error" aria-pressed="false">错</button>
+    </div>
+  </header>
+
+  <!-- ============================ 工作区 ============================ -->
+  <main class="workspace">
+
+    <!-- ---------- 左列：待受理申请列表（只做导航） ---------- -->
+    <section class="queue" aria-label="待受理会诊申请列表">
+
+      <div class="queue__head">
+        <h2 class="queue__title">
+          <svg class="icon" aria-hidden="true"><use href="#icon-inbox"/></svg>
+          待受理申请
+          <span class="count-badge">12</span>
+        </h2>
+        <button type="button" class="iconbtn" title="立即拉取待受理列表" aria-label="立即拉取待受理列表">
+          <svg class="icon" aria-hidden="true"><use href="#icon-refresh-cw"/></svg>
+        </button>
+      </div>
+
+      <div class="queue__filter">
+        <label class="field">
+          <span class="field__label">搜索请求号或来源机构</span>
+          <span class="field__control">
+            <svg class="icon field__icon" aria-hidden="true"><use href="#icon-search"/></svg>
+            <input type="search" class="input" placeholder="例如 REQ-20261123-014 或 城关镇">
+          </span>
+        </label>
+        <label class="field">
+          <span class="field__label">来源机构</span>
+          <span class="field__control">
+            <svg class="icon field__icon" aria-hidden="true"><use href="#icon-filter"/></svg>
+            <select class="input" aria-label="按来源机构筛选">
+              <option>全部机构</option>
+              <option>城关镇卫生院</option>
+              <option>红旗社区卫生院</option>
+              <option>李圩镇卫生院</option>
+            </select>
+          </span>
+        </label>
+      </div>
+
+      <div class="queue__tablewrap">
+
+        <!-- 正常：12 行静态样例 -->
+        <div class="view" data-variant="ready">
+          <table class="queue-table">
+            <caption class="visually-hidden">待受理的机构外会诊申请，静态样例数据</caption>
+            <colgroup>
+              <col class="col-req">
+              <col class="col-org">
+              <col class="col-num">
+              <col class="col-state">
+            </colgroup>
+            <thead>
+              <tr>
+                <th scope="col" class="col-req">请求号</th>
+                <th scope="col" class="col-org">来源机构</th>
+                <th scope="col" class="col-num" title="缺项数">缺项</th>
+                <th scope="col" class="col-state">状态</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="queue-row is-selected" tabindex="0" aria-selected="true"
+                  data-req="REQ-20261123-014" data-org="城关镇卫生院" data-time="2026-11-23 09:14" data-missing="3" data-state="待受理">
+                <td><span class="mono">REQ-20261123-014</span><span class="cell-sub mono">11-23 09:14</span></td>
+                <td class="ellipsis" title="城关镇卫生院">城关镇卫生院</td>
+                <td class="num">3</td>
+                <td><span class="pill pill--info">待受理</span></td>
+              </tr>
+              <tr class="queue-row" tabindex="0" aria-selected="false"
+                  data-req="REQ-20261123-013" data-org="红旗社区卫生院" data-time="2026-11-23 08:52" data-missing="0" data-state="待受理">
+                <td><span class="mono">REQ-20261123-013</span><span class="cell-sub mono">11-23 08:52</span></td>
+                <td class="ellipsis" title="红旗社区卫生院">红旗社区卫生院</td>
+                <td class="num">0</td>
+                <td><span class="pill pill--info">待受理</span></td>
+              </tr>
+              <tr class="queue-row" tabindex="0" aria-selected="false"
+                  data-req="REQ-20261123-012" data-org="李圩镇卫生院" data-time="2026-11-23 08:31" data-missing="1" data-state="待补件">
+                <td><span class="mono">REQ-20261123-012</span><span class="cell-sub mono">11-23 08:31</span></td>
+                <td class="ellipsis" title="李圩镇卫生院">李圩镇卫生院</td>
+                <td class="num">1</td>
+                <td><span class="pill pill--warning">待补件</span></td>
+              </tr>
+              <tr class="queue-row" tabindex="0" aria-selected="false"
+                  data-req="REQ-20261123-011" data-org="平滩镇卫生院" data-time="2026-11-23 08:07" data-missing="5" data-state="待受理">
+                <td><span class="mono">REQ-20261123-011</span><span class="cell-sub mono">11-23 08:07</span></td>
+                <td class="ellipsis" title="平滩镇卫生院">平滩镇卫生院</td>
+                <td class="num">5</td>
+                <td><span class="pill pill--info">待受理</span></td>
+              </tr>
+              <tr class="queue-row" tabindex="0" aria-selected="false"
+                  data-req="REQ-20261122-026" data-org="东风镇卫生院" data-time="2026-11-22 17:45" data-missing="2" data-state="待受理">
+                <td><span class="mono">REQ-20261122-026</span><span class="cell-sub mono">11-22 17:45</span></td>
+                <td class="ellipsis" title="东风镇卫生院">东风镇卫生院</td>
+                <td class="num">2</td>
+                <td><span class="pill pill--info">待受理</span></td>
+              </tr>
+              <tr class="queue-row" tabindex="0" aria-selected="false"
+                  data-req="REQ-20261122-025" data-org="青山乡卫生院" data-time="2026-11-22 16:20" data-missing="0" data-state="待受理">
+                <td><span class="mono">REQ-20261122-025</span><span class="cell-sub mono">11-22 16:20</span></td>
+                <td class="ellipsis" title="青山乡卫生院">青山乡卫生院</td>
+                <td class="num">0</td>
+                <td><span class="pill pill--info">待受理</span></td>
+              </tr>
+              <tr class="queue-row" tabindex="0" aria-selected="false"
+                  data-req="REQ-20261122-024" data-org="双河口卫生院" data-time="2026-11-22 15:58" data-missing="4" data-state="待受理">
+                <td><span class="mono">REQ-20261122-024</span><span class="cell-sub mono">11-22 15:58</span></td>
+                <td class="ellipsis" title="双河口卫生院">双河口卫生院</td>
+                <td class="num">4</td>
+                <td><span class="pill pill--info">待受理</span></td>
+              </tr>
+              <tr class="queue-row" tabindex="0" aria-selected="false"
+                  data-req="REQ-20261122-023" data-org="金塘镇卫生院" data-time="2026-11-22 14:12" data-missing="1" data-state="待补件">
+                <td><span class="mono">REQ-20261122-023</span><span class="cell-sub mono">11-22 14:12</span></td>
+                <td class="ellipsis" title="金塘镇卫生院">金塘镇卫生院</td>
+                <td class="num">1</td>
+                <td><span class="pill pill--warning">待补件</span></td>
+              </tr>
+              <tr class="queue-row" tabindex="0" aria-selected="false"
+                  data-req="REQ-20261122-022" data-org="沙洲镇卫生院" data-time="2026-11-22 11:36" data-missing="0" data-state="待受理">
+                <td><span class="mono">REQ-20261122-022</span><span class="cell-sub mono">11-22 11:36</span></td>
+                <td class="ellipsis" title="沙洲镇卫生院">沙洲镇卫生院</td>
+                <td class="num">0</td>
+                <td><span class="pill pill--info">待受理</span></td>
+              </tr>
+              <tr class="queue-row" tabindex="0" aria-selected="false"
+                  data-req="REQ-20261121-018" data-org="大通镇卫生院" data-time="2026-11-21 10:02" data-missing="6" data-state="待受理">
+                <td><span class="mono">REQ-20261121-018</span><span class="cell-sub mono">11-21 10:02</span></td>
+                <td class="ellipsis" title="大通镇卫生院">大通镇卫生院</td>
+                <td class="num">6</td>
+                <td><span class="pill pill--info">待受理</span></td>
+              </tr>
+              <tr class="queue-row" tabindex="0" aria-selected="false"
+                  data-req="REQ-20261121-017" data-org="沿河镇卫生院" data-time="2026-11-21 09:18" data-missing="2" data-state="待受理">
+                <td><span class="mono">REQ-20261121-017</span><span class="cell-sub mono">11-21 09:18</span></td>
+                <td class="ellipsis" title="沿河镇卫生院">沿河镇卫生院</td>
+                <td class="num">2</td>
+                <td><span class="pill pill--info">待受理</span></td>
+              </tr>
+              <tr class="queue-row" tabindex="0" aria-selected="false"
+                  data-req="REQ-20261121-016" data-org="新桥乡卫生院" data-time="2026-11-21 08:40" data-missing="0" data-state="待受理">
+                <td><span class="mono">REQ-20261121-016</span><span class="cell-sub mono">11-21 08:40</span></td>
+                <td class="ellipsis" title="新桥乡卫生院">新桥乡卫生院</td>
+                <td class="num">0</td>
+                <td><span class="pill pill--info">待受理</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- 加载：骨架行 -->
+        <div class="view" data-variant="loading">
+          <div class="state state--inline" role="status" aria-live="polite">
+            <svg class="icon state__icon" aria-hidden="true"><use href="#icon-refresh-cw"/></svg>
+            <p class="state__title">正在拉取待受理…</p>
+            <div class="skeleton-table" aria-hidden="true">
+              <div class="skeleton-row"><span class="sk sk--w1"></span><span class="sk sk--w2"></span><span class="sk sk--w3"></span><span class="sk sk--w4"></span></div>
+              <div class="skeleton-row"><span class="sk sk--w1"></span><span class="sk sk--w2"></span><span class="sk sk--w3"></span><span class="sk sk--w4"></span></div>
+              <div class="skeleton-row"><span class="sk sk--w1"></span><span class="sk sk--w2"></span><span class="sk sk--w3"></span><span class="sk sk--w4"></span></div>
+              <div class="skeleton-row"><span class="sk sk--w1"></span><span class="sk sk--w2"></span><span class="sk sk--w3"></span><span class="sk sk--w4"></span></div>
+              <div class="skeleton-row"><span class="sk sk--w1"></span><span class="sk sk--w2"></span><span class="sk sk--w3"></span><span class="sk sk--w4"></span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 空：今天没有待受理 -->
+        <div class="view" data-variant="empty">
+          <div class="state state--inline" role="status" aria-live="polite">
+            <svg class="icon state__icon" aria-hidden="true"><use href="#icon-inbox"/></svg>
+            <p class="state__title">今天没有待受理的机构外会诊</p>
+            <p class="state__desc">基层提交后会自动出现在这里，也可以手动拉取一次确认。</p>
+            <div class="state__actions">
+              <button type="button" class="btn btn--secondary">
+                <svg class="icon" aria-hidden="true"><use href="#icon-refresh-cw"/></svg>
+                重新拉取
+              </button>
+              <button type="button" class="btn btn--ghost">
+                <svg class="icon" aria-hidden="true"><use href="#icon-clock"/></svg>
+                查看挂起队列
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 错：平台连接失败 -->
+        <div class="view" data-variant="error">
+          <div class="state state--inline" role="alert">
+            <svg class="icon state__icon state__icon--danger" aria-hidden="true"><use href="#icon-wifi-off"/></svg>
+            <p class="state__title">平台连接失败</p>
+            <p class="state__desc">凭据可能已失效，或区域平台暂时不可达。已受理的单据不受影响。</p>
+            <div class="state__actions">
+              <button type="button" class="btn btn--secondary">
+                <svg class="icon" aria-hidden="true"><use href="#icon-rotate-ccw"/></svg>
+                重试
+              </button>
+              <button type="button" class="btn btn--ghost">
+                <svg class="icon" aria-hidden="true"><use href="#icon-bell"/></svg>
+                查看挂起队列
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 分页区：骨架期只做样式，不接数据 -->
+      <div class="queue__foot">
+        <span class="queue__total">共 12 条 · 每页 20 条</span>
+        <nav class="pager" aria-label="待受理列表分页">
+          <button type="button" class="iconbtn iconbtn--sm" disabled aria-label="上一页">
+            <svg class="icon" aria-hidden="true"><use href="#icon-chevron-left"/></svg>
+          </button>
+          <span class="pager__page is-current">1</span>
+          <span class="pager__page">2</span>
+          <span class="pager__page">3</span>
+          <button type="button" class="iconbtn iconbtn--sm" aria-label="下一页">
+            <svg class="icon" aria-hidden="true"><use href="#icon-chevron-right"/></svg>
+          </button>
+        </nav>
+      </div>
+    </section>
+
+    <!-- ---------- 右列：受理侧栏（视觉主角） ---------- -->
+    <section class="panel" aria-label="会诊申请受理单">
+
+      <!-- 面板头：四种静态形态各一套头信息，避免空态下还挂着上一件的请求号 -->
+      <header class="panel__head">
+        <div class="view view--head" data-variant="ready">
+          <div class="panel__id">
+            <span class="panel__req mono" data-slot="req">REQ-20261123-014</span>
+            <span class="pill pill--info" data-slot="state">待受理</span>
+          </div>
+          <div class="panel__facts">
+            <span class="fact">
+              <svg class="icon" aria-hidden="true"><use href="#icon-building-2"/></svg>
+              <span data-slot="org">城关镇卫生院</span>
+            </span>
+            <span class="fact">
+              <svg class="icon" aria-hidden="true"><use href="#icon-calendar-clock"/></svg>
+              <span class="mono" data-slot="time">2026-11-23 09:14</span>
+            </span>
+            <span class="fact fact--ok">
+              <svg class="icon" aria-hidden="true"><use href="#icon-shield-check"/></svg>
+              区域主索引匹配一致
+            </span>
+          </div>
+        </div>
+
+        <div class="view view--head" data-variant="loading">
+          <div class="panel__id">
+            <span class="panel__req mono">REQ-20261123-014</span>
+            <span class="pill pill--info">待受理</span>
+          </div>
+          <div class="panel__facts">
+            <span class="fact fact--muted">
+              <svg class="icon" aria-hidden="true"><use href="#icon-refresh-cw"/></svg>
+              正在读取申请详情…
+            </span>
+          </div>
+        </div>
+
+        <div class="view view--head" data-variant="empty">
+          <div class="panel__id">
+            <span class="panel__req panel__req--muted">未打开申请</span>
+          </div>
+          <div class="panel__facts">
+            <span class="fact fact--muted">从左侧待受理列表里选一件申请开始受理</span>
+          </div>
+        </div>
+
+        <div class="view view--head" data-variant="error">
+          <div class="panel__id">
+            <span class="panel__req mono">REQ-20261123-014</span>
+            <span class="pill pill--danger">读取失败</span>
+          </div>
+          <div class="panel__facts">
+            <span class="fact fact--danger">
+              <svg class="icon" aria-hidden="true"><use href="#icon-wifi-off"/></svg>
+              平台返回错误码，这一件申请暂时打不开
+            </span>
+          </div>
+        </div>
+      </header>
+
+      <!-- 面板主体：四种静态形态 -->
+      <div class="panel__body">
+
+        <!-- 正常：受理单结构（字段值为骨架占位，缺项为静态样例） -->
+        <div class="view" data-variant="ready">
+          <section class="group" aria-label="邀请要素">
+            <h3 class="group__title">
+              <svg class="icon" aria-hidden="true"><use href="#icon-file-text"/></svg>
+              邀请要素
+              <span class="group__note">五要素</span>
+            </h3>
+            <dl class="fields">
+              <div class="field-row">
+                <dt class="field-row__k">邀请事由</dt>
+                <dd class="field-row__v"><span class="sk sk--line" style="width:72%"></span></dd>
+              </div>
+              <div class="field-row">
+                <dt class="field-row__k">目的</dt>
+                <dd class="field-row__v"><span class="sk sk--line" style="width:54%"></span></dd>
+              </div>
+              <div class="field-row">
+                <dt class="field-row__k">时间安排</dt>
+                <dd class="field-row__v"><span class="sk sk--line" style="width:46%"></span></dd>
+              </div>
+              <div class="field-row">
+                <dt class="field-row__k">病历摘要</dt>
+                <dd class="field-row__v"><span class="sk sk--line" style="width:88%"></span></dd>
+              </div>
+              <div class="field-row field-row--flag">
+                <dt class="field-row__k">拟邀请医师专业与技术职务任职资格</dt>
+                <dd class="field-row__v">
+                  <span class="sk sk--line" style="width:40%"></span>
+                  <span class="flag flag--danger">
+                    <svg class="icon" aria-hidden="true"><use href="#icon-alert-triangle"/></svg>
+                    缺失
+                  </span>
+                </dd>
+              </div>
+            </dl>
+          </section>
+
+          <section class="group" aria-label="检查检验资料">
+            <h3 class="group__title">
+              <svg class="icon" aria-hidden="true"><use href="#icon-file-check-2"/></svg>
+              检查检验资料
+              <span class="group__note">机构外准入三件套</span>
+            </h3>
+            <ul class="attach">
+              <li class="attach__item">
+                <svg class="icon" aria-hidden="true"><use href="#icon-shield-check"/></svg>
+                机构外合作协议
+                <span class="attach__state attach__state--ok">已附</span>
+              </li>
+              <li class="attach__item">
+                <svg class="icon" aria-hidden="true"><use href="#icon-user"/></svg>
+                实名核验记录
+                <span class="attach__state attach__state--ok">已附</span>
+              </li>
+              <li class="attach__item">
+                <svg class="icon" aria-hidden="true"><use href="#icon-file-text"/></svg>
+                知情同意书
+                <span class="attach__state attach__state--miss">待补</span>
+              </li>
+            </ul>
+          </section>
+
+          <!-- 缺项块：位置固定在结构化字段下方 -->
+          <section class="group group--findings" aria-label="缺项清单">
+            <h3 class="group__title">
+              <svg class="icon" aria-hidden="true"><use href="#icon-alert-triangle"/></svg>
+              缺项清单
+              <span class="count-badge count-badge--danger">3</span>
+              <span class="group__note group__note--static">静态样例</span>
+            </h3>
+
+            <ol class="findings">
+              <li class="finding">
+                <div class="finding__top">
+                  <span class="finding__rule mono">R1</span>
+                  <span class="finding__path mono">invitation.invited_physician.title</span>
+                  <span class="pill pill--danger">阻断</span>
+                  <span class="finding__state">待确认</span>
+                </div>
+                <p class="finding__msg">缺少拟邀请医师的技术职务任职资格</p>
+                <details class="basis">
+                  <summary class="basis__summary">
+                    <svg class="icon" aria-hidden="true"><use href="#icon-quote"/></svg>
+                    查看依据原文
+                  </summary>
+                  <blockquote class="basis__quote">
+                    邀请至少应当包括邀请事由、目的、时间安排、患者相关病历摘要、拟邀请医师的专业和技术职务任职资格。
+                    <footer class="basis__src">《远程医疗服务管理规范（试行）》国卫医发〔2018〕25号 ·（三）远程会诊 步骤 1</footer>
+                  </blockquote>
+                </details>
+              </li>
+              <li class="finding">
+                <div class="finding__top">
+                  <span class="finding__rule mono">R2</span>
+                  <span class="finding__path mono">decision.return_reason</span>
+                  <span class="pill pill--danger">阻断</span>
+                  <span class="finding__state">待确认</span>
+                </div>
+                <p class="finding__msg">退回补件时必须填写退回理由</p>
+                <details class="basis">
+                  <summary class="basis__summary">
+                    <svg class="icon" aria-hidden="true"><use href="#icon-quote"/></svg>
+                    查看依据原文
+                  </summary>
+                  <blockquote class="basis__quote">
+                    邀请方应当对受邀方的诊疗意见进行确认，并签署诊疗意见。
+                    <footer class="basis__src">《远程医疗服务管理规范（试行）》国卫医发〔2018〕25号 ·（三）远程会诊 步骤 2</footer>
+                  </blockquote>
+                </details>
+              </li>
+              <li class="finding">
+                <div class="finding__top">
+                  <span class="finding__rule mono">R4</span>
+                  <span class="finding__path mono">lab_items[].report_no</span>
+                  <span class="pill pill--warning">提示</span>
+                  <span class="finding__state">待确认</span>
+                </div>
+                <p class="finding__msg">2 项检查检验资料缺少报告号码</p>
+                <details class="basis">
+                  <summary class="basis__summary">
+                    <svg class="icon" aria-hidden="true"><use href="#icon-quote"/></svg>
+                    查看依据原文
+                  </summary>
+                  <blockquote class="basis__quote">
+                    检查检验资料应当标明提供机构、检查时间及报告号码。
+                    <footer class="basis__src">《远程医疗服务管理规范（试行）》国卫医发〔2018〕25号 ·（三）远程会诊 步骤 2</footer>
+                  </blockquote>
+                </details>
+              </li>
+            </ol>
+          </section>
+        </div>
+
+        <!-- 加载：面板骨架 -->
+        <div class="view" data-variant="loading">
+          <div class="state state--inline" role="status" aria-live="polite">
+            <svg class="icon state__icon" aria-hidden="true"><use href="#icon-refresh-cw"/></svg>
+            <p class="state__title">正在读取申请详情…</p>
+            <div class="skeleton-panel" aria-hidden="true">
+              <span class="sk sk--line" style="width:40%"></span>
+              <span class="sk sk--line" style="width:88%"></span>
+              <span class="sk sk--line" style="width:72%"></span>
+              <span class="sk sk--line" style="width:56%"></span>
+              <span class="sk sk--line" style="width:80%"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 空：还没有打开任何申请 -->
+        <div class="view" data-variant="empty">
+          <div class="state state--inline" role="status" aria-live="polite">
+            <svg class="icon state__icon" aria-hidden="true"><use href="#icon-columns"/></svg>
+            <p class="state__title">还没有打开会诊申请</p>
+            <p class="state__desc">在左侧选一件申请，这里会显示受理单、缺项清单和依据出处。</p>
+          </div>
+        </div>
+
+        <!-- 错：详情读不到 -->
+        <div class="view" data-variant="error">
+          <div class="state state--inline" role="alert">
+            <svg class="icon state__icon state__icon--danger" aria-hidden="true"><use href="#icon-wifi-off"/></svg>
+            <p class="state__title">无法读取申请详情</p>
+            <p class="state__desc">平台返回了错误码，这一件申请暂时打不开，稍后重试即可。</p>
+            <div class="state__actions">
+              <button type="button" class="btn btn--secondary">
+                <svg class="icon" aria-hidden="true"><use href="#icon-rotate-ccw"/></svg>
+                重试
+              </button>
+              <button type="button" class="btn btn--ghost">
+                <svg class="icon" aria-hidden="true"><use href="#icon-bell"/></svg>
+                查看挂起队列
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 操作条：每种形态只留一个 primary（同屏不得出现两个同权重主按钮） -->
+      <footer class="panel__foot">
+        <div class="view view--foot" data-variant="ready">
+          <p class="panel__hint">
+            <svg class="icon" aria-hidden="true"><use href="#icon-info"/></svg>
+            <span data-slot="hint">缺项需逐条确认后才能写回</span>
+          </p>
+          <div class="panel__actions">
+            <button type="button" class="btn btn--ghost">
+              <svg class="icon" aria-hidden="true"><use href="#icon-corner-up-left"/></svg>
+              退回补件
+            </button>
+            <button type="button" class="btn btn--primary" disabled>
+              <svg class="icon" aria-hidden="true"><use href="#icon-send"/></svg>
+              写回受理
+            </button>
+          </div>
+        </div>
+
+        <div class="view view--foot" data-variant="loading">
+          <p class="panel__hint">
+            <svg class="icon" aria-hidden="true"><use href="#icon-info"/></svg>
+            正在读取申请详情，请稍候
+          </p>
+          <div class="panel__actions">
+            <button type="button" class="btn btn--primary is-loading" disabled>
+              <svg class="icon" aria-hidden="true"><use href="#icon-clock"/></svg>
+              写回中…
+            </button>
+          </div>
+        </div>
+
+        <div class="view view--foot" data-variant="empty">
+          <p class="panel__hint">
+            <svg class="icon" aria-hidden="true"><use href="#icon-info"/></svg>
+            选好申请后，这里会给出受理单、缺项清单与依据出处
+          </p>
+          <div class="panel__actions">
+            <button type="button" class="btn btn--ghost" disabled>
+              <svg class="icon" aria-hidden="true"><use href="#icon-corner-up-left"/></svg>
+              退回补件
+            </button>
+          </div>
+        </div>
+
+        <div class="view view--foot" data-variant="error">
+          <p class="panel__hint panel__hint--danger">
+            <svg class="icon" aria-hidden="true"><use href="#icon-alert-triangle"/></svg>
+            这件申请未读到，写回已挂起，不会误推进状态
+          </p>
+          <div class="panel__actions">
+            <button type="button" class="btn btn--secondary">
+              <svg class="icon" aria-hidden="true"><use href="#icon-rotate-ccw"/></svg>
+              重试读取
+            </button>
+          </div>
+        </div>
+      </footer>
+    </section>
+  </main>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

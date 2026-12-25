@@ -1,0 +1,25 @@
+[package]
+name = "consult-intake-desktop"
+version = "0.1.0"
+description = "跨机构（远程）会诊受理系统 —— 桌面壳（Tauri v2 托盘常驻 + WebView 窗口）"
+edition = "2021"
+license = "MIT"
+
+# 核心库与 GUI 解耦：命令层只调用 consult_core，不含业务判定。
+# consult_core 不依赖本 crate（cargo test 无图形环境可完整运行）。
+[dependencies]
+consult_core = { path = "..", package = "cross-org-consult-intake" }
+tauri = { version = "2", features = ["tray-icon", "image-png"] }
+tauri-plugin-notification = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+tokio = { version = "1", features = ["rt-multi-thread", "macros"] }
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[profile.release]
+opt-level = "z"
+lto = true
+strip = true

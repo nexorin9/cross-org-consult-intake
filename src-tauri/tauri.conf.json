@@ -1,0 +1,40 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "跨机构会诊受理台",
+  "version": "0.1.0",
+  "identifier": "cn.hospital.consult-intake",
+  "build": {
+    "frontendDist": "../ui"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "机构外（远程）会诊受理台",
+        "width": 1280,
+        "height": 800,
+        "minWidth": 768,
+        "minHeight": 600,
+        "resizable": true
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["msi", "nsis", "app", "dmg"],
+    "icon": ["icons/icon.png"],
+    "shortDescription": "跨机构（远程）会诊受理系统",
+    "longDescription": "上级医院受理侧桌面工具：待受理列表 + 受理单 + 缺项清单 + 写回。核心库与 GUI 解耦，命令层只调用 consult_core。",
+    "windows": {
+      "webviewInstallMode": {
+        "type": "embedBootstrapper"
+      }
+    },
+    "macOS": {
+      "minimumSystemVersion": "10.15"
+    }
+  }
+}

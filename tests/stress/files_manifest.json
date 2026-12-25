@@ -1,0 +1,52 @@
+{
+  "files": [
+    {
+      "file": "files/stress_missing_001.csv",
+      "encoding": "utf-8"
+    },
+    {
+      "file": "files/stress_missing_002.csv",
+      "encoding": "utf-8"
+    },
+    {
+      "file": "files/stress_missing_003.csv",
+      "encoding": "utf-8"
+    },
+    {
+      "file": "files/stress_overlong_summary.csv",
+      "encoding": "utf-8"
+    },
+    {
+      "file": "files/stress_overlong_item.csv",
+      "encoding": "utf-8"
+    },
+    {
+      "file": "files/stress_overlong_org.csv",
+      "encoding": "utf-8"
+    },
+    {
+      "file": "files/stress_dirty_rows.csv",
+      "encoding": "utf-8"
+    },
+    {
+      "file": "files/stress_dirty_rows_gb.csv",
+      "encoding": "gb18030"
+    },
+    {
+      "file": "files/stress_rare_char.csv",
+      "encoding": "gb18030"
+    },
+    {
+      "file": "files/stress_rare_char_utf8.csv",
+      "encoding": "utf-8"
+    },
+    {
+      "file": "files/stress_semicolon.csv",
+      "encoding": "UTF-8"
+    },
+    {
+      "file": "files/stress_multiheader.xlsx",
+      "encoding": "UTF-8"
+    }
+  ]
+}

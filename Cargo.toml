@@ -1,0 +1,38 @@
+[package]
+name = "cross-org-consult-intake"
+version = "0.1.0"
+edition = "2021"
+description = "跨机构（远程）会诊受理系统 —— 上级医院受理侧桌面小工具"
+license = "MIT"
+
+[lib]
+name = "consult_core"
+path = "src/lib.rs"
+
+[[bin]]
+name = "cli"
+path = "src/bin/cli.rs"
+
+# 依赖取舍记录（2026-12-20，详见 progress.txt Task 4「环境适配」）：
+# 本机为离线工位机，crates 缓存缺少 calamine / csv / jsonschema 依赖子树，
+# 三者分别以「自写最小 xlsx 读取（zip 目录解析 + flate2 + 自写 mini XML 解析）」
+# 「自写 RFC4180 csv 解析器」「自写受理单 mini JSON Schema 校验器」等价替换，
+# 校验语义与测试断言保持不变。
+[dependencies]
+anyhow = "1"
+chrono = { version = "0.4", default-features = false, features = ["clock", "std"] }
+encoding_rs = "0.8"
+flate2 = { version = "1", default-features = false, features = ["rust_backend"] }
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+rusqlite = { version = "0.32", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+thiserror = "2"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "time"] }
+tracing = "0.1"
+
+[profile.release]
+opt-level = "z"
+lto = true
+strip = true

@@ -1,0 +1,181 @@
+{
+  "seed": 20261220,
+  "entries": [
+    {
+      "path": "fixtures/batch/batch_0001.csv",
+      "sha256": "fe48ab0418590f49fe955c672fb8fb97016e5228b977700fdd14d765ae2fd9b3"
+    },
+    {
+      "path": "fixtures/batch/batch_0002.csv",
+      "sha256": "2549745eb4dded758c482b28c54135a8e6885848a3aeb2bf406f103fe5d93f30"
+    },
+    {
+      "path": "fixtures/batch/batch_0003.csv",
+      "sha256": "dd98891c6b66e316ba4da5738303edc2454d391940272b14cb07c2726606a89a"
+    },
+    {
+      "path": "fixtures/batch/batch_0004.csv",
+      "sha256": "b194338f49c62b0bac88f48effab98a9564961eae458207e07807fa5f22e61e7"
+    },
+    {
+      "path": "fixtures/batch/batch_0005.csv",
+      "sha256": "2280284ee579dbe9d1fa5c50cbeca4874fa7c11871f4a5f0684c9f67ce98b1d5"
+    },
+    {
+      "path": "fixtures/batch/batch_0006.csv",
+      "sha256": "ee6f0cc5bc12364f4e1a75660b7b0f25cb0503678700d143aa99c0d6134106a1"
+    },
+    {
+      "path": "fixtures/batch/batch_0007.csv",
+      "sha256": "3d52d7eef9f28b728e757375ab2504684dbc8a5b7a3750495ea2c2aab9a32498"
+    },
+    {
+      "path": "fixtures/batch/batch_0008.csv",
+      "sha256": "caffaf64b853172fde53e485f7abb64c87007a0ce2f1842a381e2186394f7b4a"
+    },
+    {
+      "path": "fixtures/batch/batch_0009.csv",
+      "sha256": "31cc929bb3d6cbb341c8169a656f714d07dadd41fc5d621a4da5d37f8c574e44"
+    },
+    {
+      "path": "fixtures/batch/batch_0010.csv",
+      "sha256": "f07e47e3542efffef9d893a9f0d01957c2a4a996038bb3fd6ae5f17df6ebfeab"
+    },
+    {
+      "path": "fixtures/batch/batch_0011.csv",
+      "sha256": "5e6afab2bf01f378ed196bdd9bf066ec0dd12f248a588d01a502ec970a01d942"
+    },
+    {
+      "path": "fixtures/batch/batch_0012.csv",
+      "sha256": "742c4ff14e9e2c5f87a4b9287749c1883d687fada14074a850a8c871402299c9"
+    },
+    {
+      "path": "fixtures/batch/batch_0013.csv",
+      "sha256": "c23a878de32c908676793044b2809f535cfe2065150f1faf3b7d87fe2bd3771f"
+    },
+    {
+      "path": "fixtures/batch/batch_0014.csv",
+      "sha256": "2ea1dcf24ec54772d21e2ee36e86e5b82af5924722b7747101c566e51cb0ccc4"
+    },
+    {
+      "path": "fixtures/batch/batch_0015.csv",
+      "sha256": "1d51b50be14b6672989439f7fcbc6148e5fe780c9cb240822e70b0ef37b263b1"
+    },
+    {
+      "path": "fixtures/batch/batch_0016.csv",
+      "sha256": "a248d84d2a7b3a8a1563c6f43c327dfd6358b28080eac9c905dd9abd9823f4d0"
+    },
+    {
+      "path": "fixtures/batch/batch_0017.csv",
+      "sha256": "6ea6afb2189c397548fc4ab2fa329da065db3d729412e22ab1aef44eeb94439a"
+    },
+    {
+      "path": "fixtures/batch/batch_0018.csv",
+      "sha256": "1b199ec5268f16e5d00fd342be3886fd34a7a9cc307c77e7e0aee61f8083da62"
+    },
+    {
+      "path": "fixtures/batch/batch_0019.csv",
+      "sha256": "59482a78ea1bda69fa57449cad3e0e03670fc56126eb01abf19c4d5786724336"
+    },
+    {
+      "path": "fixtures/batch/batch_0020.csv",
+      "sha256": "ea32975625cac99f010b9ac3535f8b9dab7033dcc9202faf920b7df8d3b4a8a9"
+    },
+    {
+      "path": "fixtures/batch/batch_0021.xlsx",
+      "sha256": "8261af44da74ea79199a85763c2ae3e0c1d0290641411bca809a8256495562a2"
+    },
+    {
+      "path": "fixtures/batch/batch_0022.xlsx",
+      "sha256": "bb97eeca802a21c00979b39ec5e7e1160b35d803afbe442239174d53971f6bf8"
+    },
+    {
+      "path": "fixtures/batch/batch_0023.xlsx",
+      "sha256": "4a11fc7b9c0e82f931f7535127f212e21ed6c2dc48ca509b72cf0ec2e5f4f63a"
+    },
+    {
+      "path": "fixtures/batch/batch_0024.xlsx",
+      "sha256": "81c9cf68920bccf907423e0b27c73cd23ffd3b324870bb7f2841644993019bb1"
+    },
+    {
+      "path": "fixtures/batch/batch_0025.xlsx",
+      "sha256": "8f0c2afa8e61b2b41608f655b76b51b7490af42c7d12e69564f1eca8fe439b93"
+    },
+    {
+      "path": "fixtures/batch/batch_0026.xlsx",
+      "sha256": "624efa6448f3f159eb0cc8f06237c8138012cbd50e5aec4d9c4dc288903974de"
+    },
+    {
+      "path": "fixtures/batch/batch_0027.xlsx",
+      "sha256": "a5d1cf1658bb6d10dfd2810ffdae49f49c07113a10a0116a16dc5594e820a74d"
+    },
+    {
+      "path": "fixtures/batch/batch_0028.xlsx",
+      "sha256": "502f2c88a41740d0d42ff152270d62a8ef74976e0ffc638538758782cdd8a7d8"
+    },
+    {
+      "path": "fixtures/batch/batch_0029.xlsx",
+      "sha256": "15049e55f28c83d007c7e203d6456598c07d7caba007d63f1bc8c9524f7ec295"
+    },
+    {
+      "path": "fixtures/batch/batch_0030.xlsx",
+      "sha256": "bee6a97ecbd1d08b8bab5696add0e3cdbac5b38024af40a71fd6dc095eb101aa"
+    },
+    {
+      "path": "tests/stress/files/stress_dirty_rows.csv",
+      "sha256": "f76658157bc6b832286fd1c150c31e040424f9b7acb20a9b278eb85c47c4efa5"
+    },
+    {
+      "path": "tests/stress/files/stress_dirty_rows_gb.csv",
+      "sha256": "373eadb20391129d5aebacb428fd12f62c18373b087d90d4fd543bc46418828f"
+    },
+    {
+      "path": "tests/stress/files/stress_missing_001.csv",
+      "sha256": "aabdda33a2b32930bf582bc52dd78ecf93d3efdd9a0d2d19760336052864bc9f"
+    },
+    {
+      "path": "tests/stress/files/stress_missing_002.csv",
+      "sha256": "fc199626659195281b8a33f17ed86087eb6ef88c7b559fce03a7e83b1c3ac9a6"
+    },
+    {
+      "path": "tests/stress/files/stress_missing_003.csv",
+      "sha256": "3d44c0e49dd4a3424c242724479bcefee474d98dc1e33e2c4faada5a78fd2a60"
+    },
+    {
+      "path": "tests/stress/files/stress_multiheader.xlsx",
+      "sha256": "23e611602c38b6f64895252efda8adbb9d845e2df85e957a58410246e86a8f91"
+    },
+    {
+      "path": "tests/stress/files/stress_overlong_item.csv",
+      "sha256": "42e96675599ac99bd0d30af95b5c4fdc522c03a35525102204651ea22ba1062e"
+    },
+    {
+      "path": "tests/stress/files/stress_overlong_org.csv",
+      "sha256": "22733958f4d2d42ac5e1c22977e2f57612a9d71342b8fbf391f38a39bbb7f0cd"
+    },
+    {
+      "path": "tests/stress/files/stress_overlong_summary.csv",
+      "sha256": "e6cece9815737f2ca4c97cdc82cd69370f2dd59e0aee1cfccb5fb631b8819aea"
+    },
+    {
+      "path": "tests/stress/files/stress_rare_char.csv",
+      "sha256": "36c56c8db602434e6d40930cf2fc19471a3b2372e9999b76ba78abecf100a98b"
+    },
+    {
+      "path": "tests/stress/files/stress_rare_char_utf8.csv",
+      "sha256": "529b339a7f8d912fbe1569e3b711017b8f95d695f9e5c73bbd864649c3eaf2bf"
+    },
+    {
+      "path": "tests/stress/files/stress_semicolon.csv",
+      "sha256": "421b103e39de30964839b81f7b105cb49de792bc1e9cb4c77fb3bb34a0533ea1"
+    },
+    {
+      "path": "tests/stress/stress_cases.json",
+      "sha256": "5dd1e8d7bcc7e2148a7f4ab1cc2cb047d2cfe4b11e316233a6d246d645076a1d"
+    },
+    {
+      "path": "tests/stress/files_manifest.json",
+      "sha256": "d5847d8beba2419621c5b0461202dd263808cfbc3399a9ab372188e63486d080"
+    }
+  ]
+}
